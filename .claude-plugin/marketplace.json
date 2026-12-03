@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "bookcover-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Describe your book, get a print-ready cover with the right spine width, and an ebook cover to match. Install via /plugin marketplace add isatimur/bookcover-md or npx skills add isatimur/bookcover-md.",
+  "plugins": [
+    {
+      "name": "bookcover-md",
+      "source": "./",
+      "description": "bookcover-md skill: book details → JSON → validate → spine specs → three 3D theme previews → print-ready full wrap, ebook cover and mockup.",
+      "homepage": "https://isatimur.github.io/bookcover-md/",
+      "license": "MIT",
+      "keywords": ["book-cover", "kdp", "print-on-demand", "ebook", "agent-skill"]
+    }
+  ]
+}

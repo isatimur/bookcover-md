@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Glass Witness: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&amp;display=swap">
+<style>
+@page{size:13.1148in 9.25in;margin:0}
+:root{--page-w:13.1148in;--page-h:9.25in}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#2a2b2e;color:#e9e9e6;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cover{position:relative;overflow:hidden;flex:none}
+.cover .ground{position:absolute;inset:0}
+.panel{position:absolute;overflow:hidden}
+.art{position:absolute;inset:0;overflow:hidden}
+.art>svg,.art-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art-img{object-fit:cover}
+.art-veil{position:absolute;inset:0}
+.trimbox{position:absolute;container-type:size}
+.safe{position:absolute;display:flex;flex-direction:column;min-width:0;min-height:0}
+.safe p,.safe h1{overflow-wrap:break-word}
+[data-fitbox]{font-size:calc(var(--fit,1) * var(--fs,4cqw));overflow:hidden;min-height:0;min-width:0}
+.f-title .w{white-space:nowrap}
+.b-copy p+p{margin-top:.75em}
+.cover[dir="rtl"] *{font-style:normal!important;letter-spacing:0!important}
+.b-copy{flex:1 1 auto}
+.b-foot{flex:none;margin-top:auto;height:1.5in;display:flex;align-items:flex-end;justify-content:flex-start}
+.barcode{position:absolute;background:#fff;display:grid;place-items:center}
+.barcode .ean13{width:100%;height:100%}
+.barcode .ean13 text{font-family:"OCR B","OCR-B",ui-monospace,"SF Mono",Menlo,monospace;fill:#000}
+.spine-in{position:absolute;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:.9em;white-space:nowrap;text-align:center}
+.spine-in>*{flex:none;line-height:1.12}
+.guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+html.show-guides .guides{display:block}
+.guides text{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px 20px;background:#17181a;border-bottom:1px solid #3a3b3f}
+.bar b{font-weight:600}
+.bar span{color:#a9aaa6}
+.bar button{font:inherit;color:#17181a;background:#f2f1ec;border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:#ffd60a}
+.bar button:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.stage{padding:28px 20px 48px;display:flex;justify-content:center}
+.stage>.cover{box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45)}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);background:none}
+  .bar{display:none}
+  .stage{padding:0;display:block;zoom:1!important}
+  .stage>.cover{box-shadow:none}
+}
+
+.mock{position:relative;width:calc(var(--fw) * 1.12 + var(--d));height:calc(var(--fh) * 1.1);perspective:2600px;perspective-origin:50% 40%}
+.mock-book{position:absolute;left:calc(var(--d) + 4%);top:3%;width:var(--fw);height:var(--fh);transform-style:preserve-3d;transform:rotateY(26deg) rotateX(2deg)}
+.mock-front,.mock-spine,.mock-pages{position:absolute;top:0;height:var(--fh);backface-visibility:hidden}
+.mock-front{left:0;width:var(--fw);transform:translateZ(calc(var(--d) / 2));border-radius:0 3px 3px 0;overflow:hidden}
+.mock-spine{left:calc(var(--d) * -1);width:var(--d);transform-origin:right center;transform:translateZ(calc(var(--d) / 2)) rotateY(-90deg);overflow:hidden}
+.mock-pages{left:var(--fw);width:var(--d);transform-origin:left center;transform:translateZ(calc(var(--d) / 2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#dcd8cf 1px 2px)}
+.mock-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.2%,rgba(0,0,0,.1) 2.6%,rgba(255,255,255,0) 5%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(0,0,0,.08))}
+.mock-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 40%,rgba(255,255,255,.08))}
+.mock-floor{position:absolute;left:8%;right:2%;bottom:2.5%;height:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:-1}
+
+.theme-thriller{color:#f4f4f2;font-family:"Source Serif 4",Georgia,"Noto Naskh Arabic","Frank Ruhl Libre","Noto Serif JP",serif}
+.theme-thriller .ground{background:radial-gradient(120% 80% at 30% 40%,#1b1b20,#0b0b0d 70%)}
+.theme-thriller .panel.spine{background:#0b0b0d}
+.theme-thriller .safe.f{padding:5.5cqw 6.5cqw 6cqw}
+.theme-thriller .f-author{order:-2;font-family:"Barlow Condensed","Arial Narrow","Noto Sans Arabic",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:min(7.4cqw,5.2cqh);line-height:1;text-align:center}
+.theme-thriller .f-series{order:-1;margin-top:1.6cqh;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.32em;font-size:2.8cqw;color:var(--accent);text-align:center}
+.theme-thriller .f-titlebox{--fs:min(calc(168cqw / var(--chars)),24cqw,15cqh);margin-top:auto;max-height:52cqh;display:flex;flex-direction:column;justify-content:flex-end}
+.theme-thriller .f-title{font-family:Anton,Impact,"Arial Narrow","Reem Kufi","Noto Naskh Arabic",sans-serif;font-weight:400;text-transform:uppercase;font-size:1em;line-height:.9;letter-spacing:.005em}
+.theme-thriller .f-title .w{display:block}
+.theme-thriller .f-subtitle{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:max(.12em,2.6cqw);margin-top:.9em;color:#d8d8d4;border-top:2px solid var(--accent);padding-top:.7em}
+.theme-thriller .art-veil{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.05) 35%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.85))}
+.theme-thriller .safe.b{padding:.42in .4in .1in}
+.theme-thriller .b-copy{--fs:11.5pt;line-height:1.45;color:#e2e2de}
+.theme-thriller .b-blurb p:first-child{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.75em;line-height:1.02;letter-spacing:.01em;color:#fff;margin-bottom:.8em}
+.theme-thriller .b-blurb p:first-child::first-line{color:var(--accent)}
+.theme-thriller .b-bio{margin-top:1.3em;font-size:.86em;color:#a9a9a4;border-left:3px solid var(--accent);padding-inline-start:.9em}
+.theme-thriller .b-imprint{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.3em;font-size:9pt;color:#cfcfca}
+.theme-thriller .spine-in{--fs:min(40cqw,3.3cqh);gap:1.2em}
+.theme-thriller .s-author{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);font-size:.82em}
+.theme-thriller .s-title{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;font-size:1.15em;letter-spacing:.03em}
+.theme-thriller .s-imprint{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:.5em;color:#bdbdb8}
+
+
+
+</style>
+</head>
+<body>
+<div class="bar" dir="ltr"><b>The Glass Witness</b><span>6 × 9 in paperback · full cover 13.115 × 9.25 in · spine 0.8648 in = 384 pages × 0.002252 in (white paper) · bleed 0.125 in</span><button type="button" id="guides-toggle" aria-pressed="false">Guides (G)</button></div>
+<main class="stage"><div class="cover theme-thriller" lang="en-GB" dir="ltr" style="width:13.1148in;height:9.25in;--accent:#e3162b" data-width-in="13.1148" data-height-in="9.25" data-spine-in="0.8648">
+<div class="ground"></div>
+<section class="panel back" style="left:0in;top:0;width:6.125in;height:9.25in"><div class="trimbox" style="left:0.125in;top:0.125in;width:6in;height:9in"><div class="safe b" style="left:0.125in;top:0.125in;width:5.75in;height:8.75in"><div class="b-copy" data-fitbox><div class="b-blurb"><p dir="auto">One window saw everything. Now someone wants it broken.</p>
+<p dir="auto">A hit-and-run on a wet night in Harrowgate leaves one clue: a shopfront camera that recorded nothing at all. Detective Mara Quill knows a blank tape is never an accident. When the shop&#39;s owner vanishes before dawn, she has forty-eight hours to find out who erased the night, and why her own name is on the work order.</p>
+<p dir="auto">The second Mara Quill case is a race through a city that keeps its secrets behind glass.</p></div><div class="b-bio"><p dir="auto">Rowan Achterberg worked night shifts in a newsroom for ten years and now writes crime fiction. He lives by a canal with too many bicycles.</p></div></div>
+<div class="b-foot"><p class="b-imprint" dir="auto">Blackwater Lane Books</p></div></div><div class="barcode" style="left:3.75in;top:7.55in;width:2in;height:1.2in"></div></div></section>
+<section class="panel spine" style="left:6.125in;top:0;width:0.8648in;height:9.25in"><div class="trimbox" style="left:0;top:0.125in;width:0.8648in;height:9in"><div class="spine-in" data-fitbox style="left:0.0625in;right:0.0625in;top:0.375in;bottom:0.375in"><span class="s-author" dir="auto">Rowan Achterberg</span><span class="s-title" dir="auto">The Glass Witness</span><span class="s-imprint" dir="auto">Blackwater Lane Books</span></div></div></section>
+<section class="panel front" style="left:6.9898in;top:0;width:6.125in;height:9.25in"><div class="art" aria-hidden="true"><svg viewBox="0 0 612.5 925" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<radialGradient id="thr-glow" cx="0.643" cy="0.423" r=".9"><stop offset="0" stop-color="#3a3a42"/><stop offset=".45" stop-color="#16161a"/><stop offset="1" stop-color="#0b0b0d"/></radialGradient>
+<filter id="thr-grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.195" numOctaves="2" seed="355"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
+</defs>
+<rect width="612.5" height="925" fill="url(#thr-glow)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="1.103" stroke-linejoin="bevel"><path d="M393.833 390.853 L456.267 396.463 L641.545 450.953 L845.583 470.849 L1006.911 510.082 L1168.639 544.85 L1363.637 581.014"/><path d="M393.833 390.853 L450.701 433.849 L633.669 589.47 L753.956 665.399 L966.639 793.291 L1145.038 964.512 L1274.411 1045.396"/><path d="M393.833 390.853 L420.05 431.276 L506.692 600.183 L574.307 711.342 L667.088 869.176 L724.499 1000.758 L790.75 1119.113"/><path d="M393.833 390.853 L419.039 447.539 L475.25 644.892 L518.135 784.316 L587.488 1013.48 L666.342 1243.467 L715.083 1354.121"/><path d="M393.833 390.853 L385.297 447.323 L356.111 606.92 L341.972 721.78 L320.815 925.243 L287.627 1075.784 L255.776 1266.933"/><path d="M393.833 390.853 L362.719 424.823 L213.512 576.746 L16.141 737.442 L-95.222 850.769 L-215.154 994.717 L-386.021 1164.853"/><path d="M393.833 390.853 L339.856 417.17 L134.076 514.47 L33.106 579.729 L-101.938 658.844 L-280.689 801.557 L-468.045 918.577"/><path d="M393.833 390.853 L338.044 395.797 L124.933 405.18 L-44.79 391.595 L-250.974 372.208 L-402.344 370.71 L-559.358 364.834"/><path d="M393.833 390.853 L359.575 382.73 L187.981 341.874 L19.946 317.26 L-144.048 270.807 L-287.822 243.695 L-502.902 193.947"/><path d="M393.833 390.853 L364.377 342.228 L293.413 256.539 L194.891 115.385 L79.415 -63.695 L-23.96 -211.371 L-106.839 -328.487"/><path d="M393.833 390.853 L377.046 333.299 L275.905 119.511 L208.336 -15.136 L174.979 -134.078 L123.536 -238.489 L63.296 -454.814"/><path d="M393.833 390.853 L400.322 327.178 L416.361 111.839 L473.718 -130.622 L491.171 -288.677 L538.761 -441.439 L553.763 -636.108"/><path d="M393.833 390.853 L405.322 339.179 L470.503 113.54 L544.737 -97.438 L609.113 -245.762 L656.853 -374.805 L736.112 -589.481"/><path d="M393.833 390.853 L440.327 339.806 L546.813 212.803 L642.894 122.987 L754.051 16.086 L830.265 -76.554 L944.592 -186.179"/><path d="M393.833 390.853 L428.571 381.29 L666.138 278.202 L828.3 214.545 L996.596 145.385 L1142.659 83.386 L1312.819 27.756"/><polygon points="428.509,396.744 420.59,411.543 414.698,427.979 405.907,428.458 387.141,427.793 364.106,420.978 361.508,411.193 351.626,390.904 356.433,380.585 375.831,367.051 378.497,350.131 400.585,356.208 404.923,358.535 419.262,366.642 431.522,375.784"/><polygon points="462.143,402.458 468.462,448.559 434.198,462.676 415.84,459.397 377.167,482.857 332.71,452.796 321.327,436.477 327.58,390.933 331.613,373.771 348.753,331.248 364.316,312.476 411.188,301.81 423.039,305.742 448.992,338.337 472.965,359.215"/><polygon points="526.404,413.376 500.121,473.04 465.147,517.743 444.49,548.63 368.008,533.415 270.78,515.558 290.615,455.803 253.806,391.023 244.643,349.894 305.834,274.499 345.157,261.602 418.74,263.067 432.935,276.906 489.392,299.873 556.245,325.918"/></g>
+<polygon points="0,603.216 612.5,321.784 612.5,384.784 0,625.266" fill="#e3162b"/>
+<rect width="612.5" height="925" filter="url(#thr-grain)" opacity=".16"/></svg></div><div class="trimbox" style="left:0in;top:0.125in;width:6in;height:9in"><div class="safe f" style="left:0.125in;top:0.125in;width:5.75in;height:8.75in"><p class="f-series" dir="auto">A Mara Quill thriller · Book 2</p>
+<div class="f-titlebox" data-fitbox style="--chars:7;--len:17"><h1 class="f-title" dir="auto"><span class="w">The</span> <span class="w">Glass</span> <span class="w">Witness</span></h1></div>
+<p class="f-author" dir="auto">Rowan Achterberg</p></div></div></section>
+<svg class="guides" viewBox="0 0 13.115 9.25" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<style>.g-bleed{fill:#ff2d55;fill-opacity:.28}.g-trim{fill:none;stroke:#ff2d55;stroke-width:1.5px;vector-effect:non-scaling-stroke}.g-spine{stroke:#0a84ff;stroke-width:1.5px;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}.g-hinge{stroke:#bf5af2;stroke-width:1px;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.g-safe{fill:none;stroke:#00c7be;stroke-width:1.25px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}.g-bar{fill:#ff9f0a;fill-opacity:.25;stroke:#ff9f0a;stroke-width:1.5px;vector-effect:non-scaling-stroke}text{font-size:.11px;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:.025px;font-weight:700}.g-big{font-size:.16px}</style>
+<path class="g-bleed" fill-rule="evenodd" d="M0 0H13.115V9.25H0Z M0.125 0.125V9.125H12.99V0.125Z"/>
+<rect class="g-trim" x="0.125" y="0.125" width="12.865" height="9"/>
+<line class="g-spine" x1="6.125" y1="0" x2="6.125" y2="9.25"/><line class="g-spine" x1="6.99" y1="0" x2="6.99" y2="9.25"/>
+<rect class="g-safe" x="0.25" y="0.25" width="5.75" height="8.75"/><rect class="g-safe" x="7.115" y="0.25" width="5.75" height="8.75"/><rect class="g-safe" x="6.188" y="0.25" width="0.74" height="8.75"/>
+<rect class="g-bar" x="3.875" y="7.675" width="2" height="1.2"/>
+<text x="4.875" y="8.315" text-anchor="middle">barcode 2 × 1.2 in</text>
+<text x="3.125" y="0.545" text-anchor="middle" class="g-big">BACK</text><text x="9.99" y="0.545" text-anchor="middle" class="g-big">FRONT</text>
+<text x="6.557" y="9.005" text-anchor="middle">0.865 in</text>
+<text x="0.06" y="0.095" text-anchor="start">bleed 0.125 in</text>
+<text x="13.055" y="0.095" text-anchor="end">13.115 × 9.25 in</text>
+<text x="0.29" y="8.95" text-anchor="start">safe 0.125 in</text>
+</svg>
+</div></main>
+<script>function fitAll(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var s=1;b.style.setProperty('--fit','1');function over(){var cs=getComputedStyle(b),f=parseFloat,room=b.clientHeight-f(cs.paddingTop)-f(cs.paddingBottom),lo=1e9,hi=-1e9;for(var i=0;i<b.children.length;i++){var c=b.children[i],m=getComputedStyle(c);lo=Math.min(lo,c.offsetTop-f(m.marginTop));hi=Math.max(hi,c.offsetTop+c.offsetHeight+f(m.marginBottom));}return (b.children.length&&(hi-lo)>room+1)||b.scrollWidth>b.clientWidth+Math.max(2,0.08*f(cs.fontSize));}while(over()&&s>0.4){s=Math.round((s-0.025)*1000)/1000;b.style.setProperty('--fit',String(s));}b.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});var h=document.documentElement;h.setAttribute('data-fit',bad?'overflow':'ok');h.setAttribute('data-scale',String(min));}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);addEventListener('load',fitAll);addEventListener('beforeprint',fitAll);(function(){var h=document.documentElement,b=document.getElementById('guides-toggle');function set(on){h.classList.toggle('show-guides',on);if(b)b.setAttribute('aria-pressed',String(on));}
+if(b)b.addEventListener('click',function(){set(!h.classList.contains('show-guides'))});addEventListener('keydown',function(e){if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)set(!h.classList.contains('show-guides'))});
+var st=document.querySelector('.stage'),c=st&&st.querySelector('.cover');function zoom(){if(!c)return;st.style.zoom='1';var w=c.getBoundingClientRect().width,z=Math.min(1,(innerWidth-40)/w);st.style.zoom=String(z);}
+zoom();addEventListener('resize',zoom);addEventListener('beforeprint',function(){st.style.zoom='1'});addEventListener('afterprint',zoom);})();</script>
+</body>
+</html>

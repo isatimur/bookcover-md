@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otto and the Moon Ladder: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&amp;display=swap">
+<style>
+@page{size:16.8221in 8.5in;margin:0}
+:root{--page-w:16.8221in;--page-h:8.5in}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#2a2b2e;color:#e9e9e6;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cover{position:relative;overflow:hidden;flex:none}
+.cover .ground{position:absolute;inset:0}
+.panel{position:absolute;overflow:hidden}
+.art{position:absolute;inset:0;overflow:hidden}
+.art>svg,.art-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art-img{object-fit:cover}
+.art-veil{position:absolute;inset:0}
+.trimbox{position:absolute;container-type:size}
+.safe{position:absolute;display:flex;flex-direction:column;min-width:0;min-height:0}
+.safe p,.safe h1{overflow-wrap:break-word}
+[data-fitbox]{font-size:calc(var(--fit,1) * var(--fs,4cqw));overflow:hidden;min-height:0;min-width:0}
+.f-title .w{white-space:nowrap}
+.b-copy p+p{margin-top:.75em}
+.cover[dir="rtl"] *{font-style:normal!important;letter-spacing:0!important}
+.b-copy{flex:1 1 auto}
+.b-foot{flex:none;margin-top:auto;height:1.5in;display:flex;align-items:flex-end;justify-content:flex-start}
+.barcode{position:absolute;background:#fff;display:grid;place-items:center}
+.barcode .ean13{width:100%;height:100%}
+.barcode .ean13 text{font-family:"OCR B","OCR-B",ui-monospace,"SF Mono",Menlo,monospace;fill:#000}
+.spine-in{position:absolute;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:.9em;white-space:nowrap;text-align:center}
+.spine-in>*{flex:none;line-height:1.12}
+.guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+html.show-guides .guides{display:block}
+.guides text{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px 20px;background:#17181a;border-bottom:1px solid #3a3b3f}
+.bar b{font-weight:600}
+.bar span{color:#a9aaa6}
+.bar button{font:inherit;color:#17181a;background:#f2f1ec;border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:#ffd60a}
+.bar button:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.stage{padding:28px 20px 48px;display:flex;justify-content:center}
+.stage>.cover{box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45)}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);background:none}
+  .bar{display:none}
+  .stage{padding:0;display:block;zoom:1!important}
+  .stage>.cover{box-shadow:none}
+}
+
+.mock{position:relative;width:calc(var(--fw) * 1.12 + var(--d));height:calc(var(--fh) * 1.1);perspective:2600px;perspective-origin:50% 40%}
+.mock-book{position:absolute;left:calc(var(--d) + 4%);top:3%;width:var(--fw);height:var(--fh);transform-style:preserve-3d;transform:rotateY(26deg) rotateX(2deg)}
+.mock-front,.mock-spine,.mock-pages{position:absolute;top:0;height:var(--fh);backface-visibility:hidden}
+.mock-front{left:0;width:var(--fw);transform:translateZ(calc(var(--d) / 2));border-radius:0 3px 3px 0;overflow:hidden}
+.mock-spine{left:calc(var(--d) * -1);width:var(--d);transform-origin:right center;transform:translateZ(calc(var(--d) / 2)) rotateY(-90deg);overflow:hidden}
+.mock-pages{left:var(--fw);width:var(--d);transform-origin:left center;transform:translateZ(calc(var(--d) / 2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#dcd8cf 1px 2px)}
+.mock-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.2%,rgba(0,0,0,.1) 2.6%,rgba(255,255,255,0) 5%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(0,0,0,.08))}
+.mock-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 40%,rgba(255,255,255,.08))}
+.mock-floor{position:absolute;left:8%;right:2%;bottom:2.5%;height:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:-1}
+
+.theme-thriller{color:#f4f4f2;font-family:"Source Serif 4",Georgia,"Noto Naskh Arabic","Frank Ruhl Libre","Noto Serif JP",serif}
+.theme-thriller .ground{background:radial-gradient(120% 80% at 30% 40%,#1b1b20,#0b0b0d 70%)}
+.theme-thriller .panel.spine{background:#0b0b0d}
+.theme-thriller .safe.f{padding:5.5cqw 6.5cqw 6cqw}
+.theme-thriller .f-author{order:-2;font-family:"Barlow Condensed","Arial Narrow","Noto Sans Arabic",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:min(7.4cqw,5.2cqh);line-height:1;text-align:center}
+.theme-thriller .f-series{order:-1;margin-top:1.6cqh;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.32em;font-size:2.8cqw;color:var(--accent);text-align:center}
+.theme-thriller .f-titlebox{--fs:min(calc(168cqw / var(--chars)),24cqw,15cqh);margin-top:auto;max-height:52cqh;display:flex;flex-direction:column;justify-content:flex-end}
+.theme-thriller .f-title{font-family:Anton,Impact,"Arial Narrow","Reem Kufi","Noto Naskh Arabic",sans-serif;font-weight:400;text-transform:uppercase;font-size:1em;line-height:.9;letter-spacing:.005em}
+.theme-thriller .f-title .w{display:block}
+.theme-thriller .f-subtitle{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:max(.12em,2.6cqw);margin-top:.9em;color:#d8d8d4;border-top:2px solid var(--accent);padding-top:.7em}
+.theme-thriller .art-veil{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.05) 35%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.85))}
+.theme-thriller .safe.b{padding:.42in .4in .1in}
+.theme-thriller .b-copy{--fs:11.5pt;line-height:1.45;color:#e2e2de}
+.theme-thriller .b-blurb p:first-child{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.75em;line-height:1.02;letter-spacing:.01em;color:#fff;margin-bottom:.8em}
+.theme-thriller .b-blurb p:first-child::first-line{color:var(--accent)}
+.theme-thriller .b-bio{margin-top:1.3em;font-size:.86em;color:#a9a9a4;border-left:3px solid var(--accent);padding-inline-start:.9em}
+.theme-thriller .b-imprint{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.3em;font-size:9pt;color:#cfcfca}
+.theme-thriller .spine-in{--fs:min(40cqw,3.3cqh);gap:1.2em}
+.theme-thriller .s-author{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);font-size:.82em}
+.theme-thriller .s-title{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;font-size:1.15em;letter-spacing:.03em}
+.theme-thriller .s-imprint{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:.5em;color:#bdbdb8}
+
+
+
+</style>
+</head>
+<body>
+<div class="bar" dir="ltr"><b>Otto and the Moon Ladder</b><span>8.25 × 8.25 in (square) paperback · full cover 16.822 × 8.5 in · spine 0.0721 in = 32 pages × 0.002252 in (white paper) · bleed 0.125 in</span><button type="button" id="guides-toggle" aria-pressed="false">Guides (G)</button></div>
+<main class="stage"><div class="cover theme-thriller" lang="en" dir="ltr" style="width:16.8221in;height:8.5in;--accent:#e3162b" data-width-in="16.8221" data-height-in="8.5" data-spine-in="0.0721">
+<div class="ground"></div>
+<section class="panel back" style="left:0in;top:0;width:8.375in;height:8.5in"><div class="trimbox" style="left:0.125in;top:0.125in;width:8.25in;height:8.25in"><div class="safe b" style="left:0.125in;top:0.125in;width:8in;height:8in"><div class="b-copy" data-fitbox><div class="b-blurb"><p dir="auto">Otto wants to visit the moon. Tonight.</p>
+<p dir="auto">He has a ladder, a jam sandwich and a very sleepy cat. What could go wrong?</p>
+<p dir="auto">A bedtime story about big plans, small steps and coming home in time for breakfast.</p></div><div class="b-bio"><p dir="auto">Saskia Brightwell writes picture books at the kitchen table, usually with a cat on the page she is working on.</p></div></div>
+<div class="b-foot"><p class="b-imprint" dir="auto">Puddle Jump Books</p></div></div><div class="barcode" style="left:6in;top:6.8in;width:2in;height:1.2in"></div></div></section>
+<section class="panel spine" style="left:8.375in;top:0;width:0.0721in;height:8.5in"><div class="trimbox" style="left:0;top:0.125in;width:0.0721in;height:8.25in"></div></section>
+<section class="panel front" style="left:8.4471in;top:0;width:8.375in;height:8.5in"><div class="art" aria-hidden="true"><svg viewBox="0 0 837.5 850" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<radialGradient id="thr-glow" cx="0.586" cy="0.41" r=".9"><stop offset="0" stop-color="#3a3a42"/><stop offset=".45" stop-color="#16161a"/><stop offset="1" stop-color="#0b0b0d"/></radialGradient>
+<filter id="thr-grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.212" numOctaves="2" seed="622"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
+</defs>
+<rect width="837.5" height="850" fill="url(#thr-glow)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="1.508" stroke-linejoin="bevel"><path d="M491.131 348.435 L528.793 355.469 L672.38 406.592 L787.152 442.033 L938.935 474.162 L1146.787 546.493 L1357.505 591.163"/><path d="M491.131 348.435 L521.336 366.487 L622.795 425.805 L821.155 552.178 L940.478 640.159 L1127.183 777.875 L1282.745 852.312"/><path d="M491.131 348.435 L524.394 386.385 L616.724 529.857 L702.531 645.172 L767.276 741.796 L885.757 885.129 L1006.529 1065.362"/><path d="M491.131 348.435 L502.557 385.225 L546.424 571.112 L566.156 697.43 L613.554 927.466 L636.805 1041.975 L671.82 1233.044"/><path d="M491.131 348.435 L466.666 400.1 L399.163 544.555 L335.245 745.772 L245.143 935.423 L184.547 1051.404 L132.549 1153.059"/><path d="M491.131 348.435 L455.732 408.64 L359.042 566.457 L290.703 680.605 L189.975 839.735 L76.089 1026.224 L-45.16 1211.172"/><path d="M491.131 348.435 L451.072 380.751 L247.616 486.433 L41.588 595.712 L-92.676 686.483 L-237.995 803.716 L-323.418 865.248"/><path d="M491.131 348.435 L444.831 358.678 L292.611 369.92 L107.59 383.569 L-39.252 416.486 L-227.919 433.558 L-344.207 430.707"/><path d="M491.131 348.435 L442.606 329.423 L335.685 285.149 L188.307 243.053 L-22.171 150.359 L-228.766 81.967 L-452.624 25.223"/><path d="M491.131 348.435 L454.22 311.919 L372.547 243.14 L242.512 147.468 L140.376 49.497 L-30.899 -82.843 L-163.02 -181.052"/><path d="M491.131 348.435 L474.327 302.534 L425.798 190.316 L366.985 92.772 L289.915 -28.667 L219.408 -213.2 L153.941 -315.329"/><path d="M491.131 348.435 L502.004 298.441 L533.275 195.505 L564.815 19.489 L589.522 -166.482 L608.382 -279.352 L641.437 -447.502"/><path d="M491.131 348.435 L518.591 311.587 L584.659 172.133 L663.107 18.967 L750.791 -126.446 L875.7 -293.698 L936.004 -381.743"/><path d="M491.131 348.435 L530.897 315.297 L685.281 140.907 L764.63 55.347 L890.771 -107.813 L1019.461 -278.871 L1111.76 -372.876"/><path d="M491.131 348.435 L531.856 340.023 L632.735 321.219 L856.038 272.819 L1032.297 233.185 L1235.258 162.578 L1381.198 115.438"/><polygon points="530.99,358.627 539.036,377.391 524.275,392.449 505.594,400.164 472.461,395.699 456.973,394.453 449.705,374.532 436.642,353.686 441.035,332.444 454.94,319.774 472.888,310.275 501.495,291.26 512.413,313.05 529.067,308.715 546.54,332.479"/><polygon points="597.592,375.657 571.13,396.789 550.902,427.807 524.085,466.301 446.373,461.745 420.222,443.965 385.743,414.825 382.495,358.904 370.448,309.914 403.342,278.912 439.649,240.75 507.785,256.561 550.811,249.205 570.767,265.055 580.495,322.701"/><polygon points="660.828,391.826 669.331,456.146 589.245,478.725 547.129,548.725 407.108,561.15 372.911,507.703 347.293,439.047 299.531,366.899 330.578,297.187 310.202,205.153 403.81,165.783 521.903,178.674 594.622,176.362 629.764,203.284 670.209,296.867"/></g>
+<polygon points="0,543.451 837.5,306.549 837.5,364.299 0,563.663" fill="#e3162b"/>
+<rect width="837.5" height="850" filter="url(#thr-grain)" opacity=".16"/></svg></div><div class="trimbox" style="left:0in;top:0.125in;width:8.25in;height:8.25in"><div class="safe f" style="left:0.125in;top:0.125in;width:8in;height:8in">
+<div class="f-titlebox" data-fitbox style="--chars:6;--len:24"><h1 class="f-title" dir="auto"><span class="w">Otto</span> <span class="w">and</span> <span class="w">the</span> <span class="w">Moon</span> <span class="w">Ladder</span></h1></div>
+<p class="f-author" dir="auto">Saskia Brightwell</p></div></div></section>
+<svg class="guides" viewBox="0 0 16.822 8.5" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<style>.g-bleed{fill:#ff2d55;fill-opacity:.28}.g-trim{fill:none;stroke:#ff2d55;stroke-width:1.5px;vector-effect:non-scaling-stroke}.g-spine{stroke:#0a84ff;stroke-width:1.5px;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}.g-hinge{stroke:#bf5af2;stroke-width:1px;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.g-safe{fill:none;stroke:#00c7be;stroke-width:1.25px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}.g-bar{fill:#ff9f0a;fill-opacity:.25;stroke:#ff9f0a;stroke-width:1.5px;vector-effect:non-scaling-stroke}text{font-size:.11px;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:.025px;font-weight:700}.g-big{font-size:.16px}</style>
+<path class="g-bleed" fill-rule="evenodd" d="M0 0H16.822V8.5H0Z M0.125 0.125V8.375H16.697V0.125Z"/>
+<rect class="g-trim" x="0.125" y="0.125" width="16.572" height="8.25"/>
+<line class="g-spine" x1="8.375" y1="0" x2="8.375" y2="8.5"/><line class="g-spine" x1="8.447" y1="0" x2="8.447" y2="8.5"/>
+<rect class="g-safe" x="0.25" y="0.25" width="8" height="8"/><rect class="g-safe" x="8.572" y="0.25" width="8" height="8"/>
+<rect class="g-bar" x="6.125" y="6.925" width="2" height="1.2"/>
+<text x="7.125" y="7.565" text-anchor="middle">barcode 2 × 1.2 in</text>
+<text x="4.25" y="0.545" text-anchor="middle" class="g-big">BACK</text><text x="12.572" y="0.545" text-anchor="middle" class="g-big">FRONT</text>
+<text x="8.411" y="8.255" text-anchor="middle">0.072 in</text>
+<text x="0.06" y="0.095" text-anchor="start">bleed 0.125 in</text>
+<text x="16.762" y="0.095" text-anchor="end">16.822 × 8.5 in</text>
+<text x="0.29" y="8.2" text-anchor="start">safe 0.125 in</text>
+</svg>
+</div></main>
+<script>function fitAll(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var s=1;b.style.setProperty('--fit','1');function over(){var cs=getComputedStyle(b),f=parseFloat,room=b.clientHeight-f(cs.paddingTop)-f(cs.paddingBottom),lo=1e9,hi=-1e9;for(var i=0;i<b.children.length;i++){var c=b.children[i],m=getComputedStyle(c);lo=Math.min(lo,c.offsetTop-f(m.marginTop));hi=Math.max(hi,c.offsetTop+c.offsetHeight+f(m.marginBottom));}return (b.children.length&&(hi-lo)>room+1)||b.scrollWidth>b.clientWidth+Math.max(2,0.08*f(cs.fontSize));}while(over()&&s>0.4){s=Math.round((s-0.025)*1000)/1000;b.style.setProperty('--fit',String(s));}b.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});var h=document.documentElement;h.setAttribute('data-fit',bad?'overflow':'ok');h.setAttribute('data-scale',String(min));}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);addEventListener('load',fitAll);addEventListener('beforeprint',fitAll);(function(){var h=document.documentElement,b=document.getElementById('guides-toggle');function set(on){h.classList.toggle('show-guides',on);if(b)b.setAttribute('aria-pressed',String(on));}
+if(b)b.addEventListener('click',function(){set(!h.classList.contains('show-guides'))});addEventListener('keydown',function(e){if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)set(!h.classList.contains('show-guides'))});
+var st=document.querySelector('.stage'),c=st&&st.querySelector('.cover');function zoom(){if(!c)return;st.style.zoom='1';var w=c.getBoundingClientRect().width,z=Math.min(1,(innerWidth-40)/w);st.style.zoom=String(z);}
+zoom();addEventListener('resize',zoom);addEventListener('beforeprint',function(){st.style.zoom='1'});addEventListener('afterprint',zoom);})();</script>
+</body>
+</html>

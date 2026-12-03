@@ -1,0 +1,52 @@
+{
+  "name": "bookcover-md",
+  "version": "0.1.0",
+  "description": "Describe your book, get a print-ready cover with the right spine width, and an ebook cover to match. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "bookcover-md": "cli/bookcover-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "book-cover",
+    "kdp",
+    "print-on-demand",
+    "spine-width",
+    "ebook-cover",
+    "self-publishing",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/bookcover-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/bookcover-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/bookcover-md/issues"
+  },
+  "license": "MIT"
+}

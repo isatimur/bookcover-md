@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/bookcover-md.schema.json",
+  "title": "The Glass Witness",
+  "author": "Rowan Achterberg",
+  "series": "A Mara Quill thriller · Book 2",
+  "blurb": "One window saw everything. Now someone wants it broken.\n\nA hit-and-run on a wet night in Harrowgate leaves one clue: a shopfront camera that recorded nothing at all. Detective Mara Quill knows a blank tape is never an accident. When the shop's owner vanishes before dawn, she has forty-eight hours to find out who erased the night, and why her own name is on the work order.\n\nThe second Mara Quill case is a race through a city that keeps its secrets behind glass.",
+  "author_bio": "Rowan Achterberg worked night shifts in a newsroom for ten years and now writes crime fiction. He lives by a canal with too many bicycles.",
+  "publisher": "Blackwater Lane Books",
+  "trim": "6x9",
+  "pages": 384,
+  "paper": "white",
+  "binding": "paperback",
+  "theme": "thriller",
+  "lang": "en-GB",
+  "mood": "dark, fast police thriller"
+}

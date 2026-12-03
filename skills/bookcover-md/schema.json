@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://isatimur.github.io/bookcover-md/schema/bookcover-md.schema.json",
+  "title": "bookcover-md book",
+  "description": "One book: the words on the cover and the print specs. The engine computes the spine width from pages and paper.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "author", "trim", "pages"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The book title, on the front and the spine." },
+    "subtitle": { "type": "string", "maxLength": 160, "description": "Optional line under the title." },
+    "author": { "type": "string", "minLength": 1, "maxLength": 80, "description": "The name as it should appear on the cover." },
+    "series": { "type": "string", "maxLength": 80, "description": "Optional series line, such as \"Book 2\"." },
+    "blurb": { "type": "string", "maxLength": 1400, "description": "Back cover copy. A blank line starts a new paragraph; the first paragraph is the hook." },
+    "author_bio": { "type": "string", "maxLength": 500, "description": "A short author bio for the back." },
+    "isbn": { "type": "string", "description": "Optional ISBN-10 or ISBN-13. When set, the back shows an EAN-13 barcode; without it the barcode area stays clear for KDP." },
+    "publisher": { "type": "string", "maxLength": 60, "description": "Publisher or imprint name, on the back and a wide spine." },
+    "trim": { "enum": ["5x8", "5.5x8.5", "6x9", "8.5x11", "8.25x8.25"], "description": "Trim size in inches, width x height." },
+    "pages": { "type": "integer", "minimum": 24, "maximum": 828, "description": "Interior page count. Sets the spine width." },
+    "paper": { "enum": ["white", "cream"], "default": "white", "description": "Interior paper. Cream is thicker." },
+    "binding": { "enum": ["paperback", "hardcover"], "default": "paperback" },
+    "spine_in": { "type": "number", "minimum": 0.2, "maximum": 3, "description": "Hardcover only: the spine width from the KDP cover template." },
+    "mood": { "type": "string", "maxLength": 80, "description": "Genre and mood in a few words. The agent uses it to suggest themes; it is not printed." },
+    "theme": { "enum": ["literary", "thriller", "romance", "picture-book", "business"] },
+    "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "description": "Optional accent colour that replaces the theme's own." },
+    "image": { "type": "string", "description": "Optional front image: an https:// URL, a data:image/png|jpeg|webp|gif;base64 URI, or a relative path." },
+    "image_alt": { "type": "string", "maxLength": 200, "description": "What the front image shows." },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "description": "Language tag. Arabic, Hebrew, Persian and Urdu books get a right-to-left wrap: front | spine | back." }
+  }
+}

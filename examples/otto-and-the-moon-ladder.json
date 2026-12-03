@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema/bookcover-md.schema.json",
+  "title": "Otto and the Moon Ladder",
+  "author": "Saskia Brightwell",
+  "blurb": "Otto wants to visit the moon. Tonight.\n\nHe has a ladder, a jam sandwich and a very sleepy cat. What could go wrong?\n\nA bedtime story about big plans, small steps and coming home in time for breakfast.",
+  "author_bio": "Saskia Brightwell writes picture books at the kitchen table, usually with a cat on the page she is working on.",
+  "publisher": "Puddle Jump Books",
+  "trim": "8.25x8.25",
+  "pages": 32,
+  "paper": "white",
+  "binding": "paperback",
+  "theme": "picture-book",
+  "lang": "en",
+  "mood": "gentle bedtime picture book"
+}

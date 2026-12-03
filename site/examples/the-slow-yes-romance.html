@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Slow Yes: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;family=Marcellus&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap">
+<style>
+@page{size:12.7725in 9.25in;margin:0}
+:root{--page-w:12.7725in;--page-h:9.25in}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#2a2b2e;color:#e9e9e6;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cover{position:relative;overflow:hidden;flex:none}
+.cover .ground{position:absolute;inset:0}
+.panel{position:absolute;overflow:hidden}
+.art{position:absolute;inset:0;overflow:hidden}
+.art>svg,.art-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art-img{object-fit:cover}
+.art-veil{position:absolute;inset:0}
+.trimbox{position:absolute;container-type:size}
+.safe{position:absolute;display:flex;flex-direction:column;min-width:0;min-height:0}
+.safe p,.safe h1{overflow-wrap:break-word}
+[data-fitbox]{font-size:calc(var(--fit,1) * var(--fs,4cqw));overflow:hidden;min-height:0;min-width:0}
+.f-title .w{white-space:nowrap}
+.b-copy p+p{margin-top:.75em}
+.cover[dir="rtl"] *{font-style:normal!important;letter-spacing:0!important}
+.b-copy{flex:1 1 auto}
+.b-foot{flex:none;margin-top:auto;height:1.5in;display:flex;align-items:flex-end;justify-content:flex-start}
+.barcode{position:absolute;background:#fff;display:grid;place-items:center}
+.barcode .ean13{width:100%;height:100%}
+.barcode .ean13 text{font-family:"OCR B","OCR-B",ui-monospace,"SF Mono",Menlo,monospace;fill:#000}
+.spine-in{position:absolute;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:.9em;white-space:nowrap;text-align:center}
+.spine-in>*{flex:none;line-height:1.12}
+.guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+html.show-guides .guides{display:block}
+.guides text{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px 20px;background:#17181a;border-bottom:1px solid #3a3b3f}
+.bar b{font-weight:600}
+.bar span{color:#a9aaa6}
+.bar button{font:inherit;color:#17181a;background:#f2f1ec;border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:#ffd60a}
+.bar button:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.stage{padding:28px 20px 48px;display:flex;justify-content:center}
+.stage>.cover{box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45)}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);background:none}
+  .bar{display:none}
+  .stage{padding:0;display:block;zoom:1!important}
+  .stage>.cover{box-shadow:none}
+}
+
+.mock{position:relative;width:calc(var(--fw) * 1.12 + var(--d));height:calc(var(--fh) * 1.1);perspective:2600px;perspective-origin:50% 40%}
+.mock-book{position:absolute;left:calc(var(--d) + 4%);top:3%;width:var(--fw);height:var(--fh);transform-style:preserve-3d;transform:rotateY(26deg) rotateX(2deg)}
+.mock-front,.mock-spine,.mock-pages{position:absolute;top:0;height:var(--fh);backface-visibility:hidden}
+.mock-front{left:0;width:var(--fw);transform:translateZ(calc(var(--d) / 2));border-radius:0 3px 3px 0;overflow:hidden}
+.mock-spine{left:calc(var(--d) * -1);width:var(--d);transform-origin:right center;transform:translateZ(calc(var(--d) / 2)) rotateY(-90deg);overflow:hidden}
+.mock-pages{left:var(--fw);width:var(--d);transform-origin:left center;transform:translateZ(calc(var(--d) / 2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#dcd8cf 1px 2px)}
+.mock-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.2%,rgba(0,0,0,.1) 2.6%,rgba(255,255,255,0) 5%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(0,0,0,.08))}
+.mock-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 40%,rgba(255,255,255,.08))}
+.mock-floor{position:absolute;left:8%;right:2%;bottom:2.5%;height:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:-1}
+
+.theme-romance{color:#fbeff2;font-family:Lora,Georgia,"Noto Naskh Arabic","Frank Ruhl Libre","Noto Serif JP",serif}
+.theme-romance .ground{background:radial-gradient(90% 60% at 50% 30%,#4a2148,#2a1433 75%)}
+.theme-romance .panel.spine{background:linear-gradient(180deg,#3b1a40,#2a1433 60%,#1e0e25)}
+.theme-romance .safe.f{padding:11cqw 11cqw 9cqw;align-items:center;text-align:center}
+.theme-romance .f-series{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.3em;font-size:2.6cqw;color:var(--accent)}
+.theme-romance .f-titlebox{--fs:min(15cqw,9.6cqh);margin-top:6cqh;max-height:44cqh;width:100%}
+.theme-romance .f-title{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery","Reem Kufi","Noto Naskh Arabic",cursive;font-weight:400;font-size:1em;line-height:1.08;color:var(--accent);text-shadow:0 .03em .12em rgba(40,8,40,.45)}
+.theme-romance .f-title::after{content:"";display:block;width:36%;height:1px;margin:.32em auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.theme-romance .f-subtitle{font-style:italic;font-size:.22em;margin-top:.5em;line-height:1.3;color:#fde9ee}
+.theme-romance .f-author{margin-top:auto;font-family:Marcellus,Georgia,"Noto Naskh Arabic",serif;text-transform:uppercase;letter-spacing:.32em;font-size:min(4.2cqw,3cqh);color:#fff;padding-inline-start:.32em}
+.theme-romance .art-veil{background:linear-gradient(180deg,rgba(42,20,51,.55),rgba(42,20,51,.1) 45%,rgba(42,20,51,.8))}
+.theme-romance .safe.b{padding:.5in .45in .1in;text-align:center;align-items:center}
+.theme-romance .b-copy{--fs:11.5pt;line-height:1.5;color:#f6e6ea;width:100%}
+.theme-romance .b-blurb p:first-child{font-style:italic;font-size:1.3em;line-height:1.3;color:var(--accent);margin-bottom:1em}
+.theme-romance .b-blurb p:first-child::before{content:"";display:block;width:3em;height:1px;margin:0 auto 1em;background:var(--accent)}
+.theme-romance .b-bio{margin-top:1.4em;font-size:.86em;color:#d9bfc8;font-style:italic}
+.theme-romance .b-foot{width:100%}
+.theme-romance .b-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.28em;font-size:9pt;color:var(--accent)}
+.theme-romance .spine-in{--fs:min(42cqw,3.2cqh);gap:1.4em}
+.theme-romance .s-title{font-family:"Pinyon Script","Snell Roundhand",cursive;font-size:1.45em;color:var(--accent)}
+.theme-romance .s-author{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.22em;font-size:.62em}
+.theme-romance .s-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.2em;font-size:.45em;color:var(--accent)}
+
+
+
+</style>
+</head>
+<body>
+<div class="bar" dir="ltr"><b>The Slow Yes</b><span>6 × 9 in paperback · full cover 12.773 × 9.25 in · spine 0.5225 in = 232 pages × 0.002252 in (white paper) · bleed 0.125 in</span><button type="button" id="guides-toggle" aria-pressed="false">Guides (G)</button></div>
+<main class="stage"><div class="cover theme-romance" lang="en" dir="ltr" style="width:12.7725in;height:9.25in;--accent:#f0c98d" data-width-in="12.7725" data-height-in="9.25" data-spine-in="0.5225">
+<div class="ground"></div>
+<section class="panel back" style="left:0in;top:0;width:6.125in;height:9.25in"><div class="trimbox" style="left:0.125in;top:0.125in;width:6in;height:9in"><div class="safe b" style="left:0.125in;top:0.125in;width:5.75in;height:8.75in"><div class="b-copy" data-fitbox><div class="b-blurb"><p dir="auto">Pressure gets a signature. Patience gets a customer.</p>
+<p dir="auto">Most sales advice is about closing faster. This book is about the other way: asking better questions, saying the price out loud, and letting people decide in their own time.</p>
+<p dir="auto">In twelve short chapters, with scripts you can use on Monday, you will learn to run a first call, handle the word &quot;maybe&quot;, and follow up without feeling like a nuisance.</p></div><div class="b-bio"><p dir="auto">Dana Okafor-Reyes ran sales for small software teams for fifteen years. She now teaches founders to sell without the squeeze.</p></div></div>
+<div class="b-foot"><p class="b-imprint" dir="auto">Plainspoken Press</p></div></div><div class="barcode" style="left:3.75in;top:7.55in;width:2in;height:1.2in"></div></div></section>
+<section class="panel spine" style="left:6.125in;top:0;width:0.5225in;height:9.25in"><div class="trimbox" style="left:0;top:0.125in;width:0.5225in;height:9in"><div class="spine-in" data-fitbox style="left:0.0625in;right:0.0625in;top:0.375in;bottom:0.375in"><span class="s-author" dir="auto">Dana Okafor-Reyes</span><span class="s-title" dir="auto">The Slow Yes</span><span class="s-imprint" dir="auto">Plainspoken Press</span></div></div></section>
+<section class="panel front" style="left:6.6475in;top:0;width:6.125in;height:9.25in"><div class="art" aria-hidden="true"><svg viewBox="0 0 612.5 925" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="rom-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f0f2b"/><stop offset=".34" stop-color="#4e1f4c"/><stop offset=".6" stop-color="#a9436d"/><stop offset=".8" stop-color="#ec8f76"/><stop offset="1" stop-color="#ffcf9e"/></linearGradient>
+<radialGradient id="rom-sun"><stop offset="0" stop-color="#fff4d8"/><stop offset=".35" stop-color="#ffd59a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb08a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="612.5" height="925" fill="url(#rom-sky)"/>
+<circle cx="241.67" cy="732.5" r="249.6" fill="url(#rom-sun)"/>
+<circle cx="241.67" cy="732.5" r="78" fill="#fff1d6" opacity=".92"/>
+<circle cx="595.176" cy="417.491" r="5.323" fill="#f0c98d" opacity="0.116"/><circle cx="104.043" cy="600.418" r="20.435" fill="#f0c98d" opacity="0.204"/><circle cx="409.374" cy="404.521" r="8.187" fill="#fff" opacity="0.146"/><circle cx="179.809" cy="376.92" r="20.474" fill="#f0c98d" opacity="0.145"/><circle cx="468.902" cy="100.684" r="16.928" fill="#fff" opacity="0.168"/><circle cx="18.623" cy="417.611" r="6.191" fill="#fff" opacity="0.082"/><circle cx="10.013" cy="286.964" r="13.218" fill="#fff" opacity="0.096"/><circle cx="388.678" cy="574.401" r="19.162" fill="#f0c98d" opacity="0.054"/><circle cx="405.906" cy="4.303" r="6.314" fill="#fff" opacity="0.093"/><circle cx="167.28" cy="436.37" r="13.347" fill="#fff" opacity="0.154"/><circle cx="498.028" cy="608.306" r="16.85" fill="#fff" opacity="0.133"/><circle cx="397.338" cy="88.228" r="18.047" fill="#fff" opacity="0.146"/><circle cx="145.886" cy="511.078" r="12.262" fill="#fff" opacity="0.166"/><circle cx="47.996" cy="143.288" r="14.45" fill="#f0c98d" opacity="0.108"/><circle cx="31.646" cy="124.553" r="4.115" fill="#fff" opacity="0.116"/><circle cx="241.587" cy="687.046" r="14.036" fill="#fff" opacity="0.145"/><circle cx="308.621" cy="472.907" r="15.204" fill="#fff" opacity="0.16"/><circle cx="574.64" cy="244.884" r="5.79" fill="#f0c98d" opacity="0.173"/><circle cx="298.635" cy="568.739" r="3.895" fill="#fff" opacity="0.078"/><circle cx="107.507" cy="21.895" r="9.483" fill="#f0c98d" opacity="0.119"/><circle cx="99.218" cy="101.013" r="5.151" fill="#fff" opacity="0.16"/><circle cx="50.413" cy="268.79" r="4.922" fill="#fff" opacity="0.202"/><circle cx="202.57" cy="608.687" r="12.507" fill="#fff" opacity="0.092"/><circle cx="53.886" cy="649.342" r="23.54" fill="#fff" opacity="0.167"/><circle cx="270.315" cy="290.618" r="27.832" fill="#fff" opacity="0.053"/><circle cx="162.15" cy="615.605" r="6.94" fill="#fff" opacity="0.069"/><circle cx="210.679" cy="515.456" r="13.076" fill="#f0c98d" opacity="0.089"/><circle cx="588.361" cy="213.125" r="11.685" fill="#fff" opacity="0.114"/><circle cx="177.476" cy="621.878" r="12.716" fill="#f0c98d" opacity="0.125"/><circle cx="575.757" cy="329.509" r="4.789" fill="#fff" opacity="0.132"/><circle cx="503.611" cy="65.48" r="16.008" fill="#fff" opacity="0.12"/><circle cx="100.345" cy="627.126" r="21.51" fill="#f0c98d" opacity="0.06"/><circle cx="473.291" cy="539.371" r="18.045" fill="#fff" opacity="0.191"/><circle cx="572.855" cy="490.55" r="9.668" fill="#fff" opacity="0.17"/>
+<path d="M0 925 L0 759.5 Q51.042 761.287 102.083 767.955 Q153.125 725.333 204.167 766.663 Q255.208 739.433 306.25 758.785 Q357.292 782.932 408.333 751.564 Q459.375 792.102 510.417 751.64 Q561.458 753.511 612.5 758.942 L612.5 925 Z" fill="#7a3159"/>
+<path d="M0 925 L0 804.5 Q51.042 808.686 102.083 796.734 Q153.125 835.703 204.167 799.204 Q255.208 817.008 306.25 806.543 Q357.292 779.989 408.333 812.004 Q459.375 778.879 510.417 810.565 Q561.458 815.304 612.5 803.55 L612.5 925 Z" fill="#4a1d45"/>
+<path d="M0 925 L0 849.5 Q51.042 852.303 102.083 842.879 Q153.125 876.125 204.167 844.817 Q255.208 860.941 306.25 851.06 Q357.292 828.996 408.333 855.869 Q459.375 827.089 510.417 854.822 Q561.458 858.014 612.5 848.882 L612.5 925 Z" fill="#2a1433"/>
+<g fill="none" stroke="#f0c98d" stroke-opacity=".75">
+<g stroke-width="1.35"><rect x="27" y="39.5" width="546" height="846"/></g><g stroke-width="0.675"><rect x="34.56" y="47.06" width="530.88" height="830.88"/></g>
+</g></svg></div><div class="trimbox" style="left:0in;top:0.125in;width:6in;height:9in"><div class="safe f" style="left:0.125in;top:0.125in;width:5.75in;height:8.75in">
+<div class="f-titlebox" data-fitbox style="--chars:4;--len:12"><h1 class="f-title" dir="auto"><span class="w">The</span> <span class="w">Slow</span> <span class="w">Yes</span></h1><p class="f-subtitle" dir="auto">How to sell without the squeeze</p></div>
+<p class="f-author" dir="auto">Dana Okafor-Reyes</p></div></div></section>
+<svg class="guides" viewBox="0 0 12.773 9.25" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<style>.g-bleed{fill:#ff2d55;fill-opacity:.28}.g-trim{fill:none;stroke:#ff2d55;stroke-width:1.5px;vector-effect:non-scaling-stroke}.g-spine{stroke:#0a84ff;stroke-width:1.5px;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}.g-hinge{stroke:#bf5af2;stroke-width:1px;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.g-safe{fill:none;stroke:#00c7be;stroke-width:1.25px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}.g-bar{fill:#ff9f0a;fill-opacity:.25;stroke:#ff9f0a;stroke-width:1.5px;vector-effect:non-scaling-stroke}text{font-size:.11px;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:.025px;font-weight:700}.g-big{font-size:.16px}</style>
+<path class="g-bleed" fill-rule="evenodd" d="M0 0H12.773V9.25H0Z M0.125 0.125V9.125H12.648V0.125Z"/>
+<rect class="g-trim" x="0.125" y="0.125" width="12.523" height="9"/>
+<line class="g-spine" x1="6.125" y1="0" x2="6.125" y2="9.25"/><line class="g-spine" x1="6.648" y1="0" x2="6.648" y2="9.25"/>
+<rect class="g-safe" x="0.25" y="0.25" width="5.75" height="8.75"/><rect class="g-safe" x="6.773" y="0.25" width="5.75" height="8.75"/><rect class="g-safe" x="6.188" y="0.25" width="0.398" height="8.75"/>
+<rect class="g-bar" x="3.875" y="7.675" width="2" height="1.2"/>
+<text x="4.875" y="8.315" text-anchor="middle">barcode 2 × 1.2 in</text>
+<text x="3.125" y="0.545" text-anchor="middle" class="g-big">BACK</text><text x="9.648" y="0.545" text-anchor="middle" class="g-big">FRONT</text>
+<text x="6.386" y="9.005" text-anchor="middle">0.523 in</text>
+<text x="0.06" y="0.095" text-anchor="start">bleed 0.125 in</text>
+<text x="12.713" y="0.095" text-anchor="end">12.773 × 9.25 in</text>
+<text x="0.29" y="8.95" text-anchor="start">safe 0.125 in</text>
+</svg>
+</div></main>
+<script>function fitAll(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var s=1;b.style.setProperty('--fit','1');function over(){var cs=getComputedStyle(b),f=parseFloat,room=b.clientHeight-f(cs.paddingTop)-f(cs.paddingBottom),lo=1e9,hi=-1e9;for(var i=0;i<b.children.length;i++){var c=b.children[i],m=getComputedStyle(c);lo=Math.min(lo,c.offsetTop-f(m.marginTop));hi=Math.max(hi,c.offsetTop+c.offsetHeight+f(m.marginBottom));}return (b.children.length&&(hi-lo)>room+1)||b.scrollWidth>b.clientWidth+Math.max(2,0.08*f(cs.fontSize));}while(over()&&s>0.4){s=Math.round((s-0.025)*1000)/1000;b.style.setProperty('--fit',String(s));}b.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});var h=document.documentElement;h.setAttribute('data-fit',bad?'overflow':'ok');h.setAttribute('data-scale',String(min));}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);addEventListener('load',fitAll);addEventListener('beforeprint',fitAll);(function(){var h=document.documentElement,b=document.getElementById('guides-toggle');function set(on){h.classList.toggle('show-guides',on);if(b)b.setAttribute('aria-pressed',String(on));}
+if(b)b.addEventListener('click',function(){set(!h.classList.contains('show-guides'))});addEventListener('keydown',function(e){if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)set(!h.classList.contains('show-guides'))});
+var st=document.querySelector('.stage'),c=st&&st.querySelector('.cover');function zoom(){if(!c)return;st.style.zoom='1';var w=c.getBoundingClientRect().width,z=Math.min(1,(innerWidth-40)/w);st.style.zoom=String(z);}
+zoom();addEventListener('resize',zoom);addEventListener('beforeprint',function(){st.style.zoom='1'});addEventListener('afterprint',zoom);})();</script>
+</body>
+</html>

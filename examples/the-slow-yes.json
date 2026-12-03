@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/bookcover-md.schema.json",
+  "title": "The Slow Yes",
+  "subtitle": "How to sell without the squeeze",
+  "author": "Dana Okafor-Reyes",
+  "blurb": "Pressure gets a signature. Patience gets a customer.\n\nMost sales advice is about closing faster. This book is about the other way: asking better questions, saying the price out loud, and letting people decide in their own time.\n\nIn twelve short chapters, with scripts you can use on Monday, you will learn to run a first call, handle the word \"maybe\", and follow up without feeling like a nuisance.",
+  "author_bio": "Dana Okafor-Reyes ran sales for small software teams for fifteen years. She now teaches founders to sell without the squeeze.",
+  "publisher": "Plainspoken Press",
+  "trim": "6x9",
+  "pages": 232,
+  "paper": "white",
+  "binding": "paperback",
+  "theme": "business",
+  "lang": "en",
+  "mood": "clean, confident business non-fiction"
+}

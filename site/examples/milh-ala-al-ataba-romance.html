@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ملح على العتبة: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;family=Marcellus&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;family=Noto+Naskh+Arabic:wght@400;600;700&amp;family=Reem+Kufi:wght@500;700&amp;display=swap">
+<style>
+@page{size:10.61in 8.25in;margin:0}
+:root{--page-w:10.61in;--page-h:8.25in}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#2a2b2e;color:#e9e9e6;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cover{position:relative;overflow:hidden;flex:none}
+.cover .ground{position:absolute;inset:0}
+.panel{position:absolute;overflow:hidden}
+.art{position:absolute;inset:0;overflow:hidden}
+.art>svg,.art-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art-img{object-fit:cover}
+.art-veil{position:absolute;inset:0}
+.trimbox{position:absolute;container-type:size}
+.safe{position:absolute;display:flex;flex-direction:column;min-width:0;min-height:0}
+.safe p,.safe h1{overflow-wrap:break-word}
+[data-fitbox]{font-size:calc(var(--fit,1) * var(--fs,4cqw));overflow:hidden;min-height:0;min-width:0}
+.f-title .w{white-space:nowrap}
+.b-copy p+p{margin-top:.75em}
+.cover[dir="rtl"] *{font-style:normal!important;letter-spacing:0!important}
+.b-copy{flex:1 1 auto}
+.b-foot{flex:none;margin-top:auto;height:1.5in;display:flex;align-items:flex-end;justify-content:flex-start}
+.barcode{position:absolute;background:#fff;display:grid;place-items:center}
+.barcode .ean13{width:100%;height:100%}
+.barcode .ean13 text{font-family:"OCR B","OCR-B",ui-monospace,"SF Mono",Menlo,monospace;fill:#000}
+.spine-in{position:absolute;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:.9em;white-space:nowrap;text-align:center}
+.spine-in>*{flex:none;line-height:1.12}
+.guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+html.show-guides .guides{display:block}
+.guides text{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px 20px;background:#17181a;border-bottom:1px solid #3a3b3f}
+.bar b{font-weight:600}
+.bar span{color:#a9aaa6}
+.bar button{font:inherit;color:#17181a;background:#f2f1ec;border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:#ffd60a}
+.bar button:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.stage{padding:28px 20px 48px;display:flex;justify-content:center}
+.stage>.cover{box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45)}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);background:none}
+  .bar{display:none}
+  .stage{padding:0;display:block;zoom:1!important}
+  .stage>.cover{box-shadow:none}
+}
+
+.mock{position:relative;width:calc(var(--fw) * 1.12 + var(--d));height:calc(var(--fh) * 1.1);perspective:2600px;perspective-origin:50% 40%}
+.mock-book{position:absolute;left:calc(var(--d) + 4%);top:3%;width:var(--fw);height:var(--fh);transform-style:preserve-3d;transform:rotateY(26deg) rotateX(2deg)}
+.mock-front,.mock-spine,.mock-pages{position:absolute;top:0;height:var(--fh);backface-visibility:hidden}
+.mock-front{left:0;width:var(--fw);transform:translateZ(calc(var(--d) / 2));border-radius:0 3px 3px 0;overflow:hidden}
+.mock-spine{left:calc(var(--d) * -1);width:var(--d);transform-origin:right center;transform:translateZ(calc(var(--d) / 2)) rotateY(-90deg);overflow:hidden}
+.mock-pages{left:var(--fw);width:var(--d);transform-origin:left center;transform:translateZ(calc(var(--d) / 2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#dcd8cf 1px 2px)}
+.mock-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.2%,rgba(0,0,0,.1) 2.6%,rgba(255,255,255,0) 5%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(0,0,0,.08))}
+.mock-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 40%,rgba(255,255,255,.08))}
+.mock-floor{position:absolute;left:8%;right:2%;bottom:2.5%;height:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:-1}
+
+.theme-romance{color:#fbeff2;font-family:Lora,Georgia,"Noto Naskh Arabic","Frank Ruhl Libre","Noto Serif JP",serif}
+.theme-romance .ground{background:radial-gradient(90% 60% at 50% 30%,#4a2148,#2a1433 75%)}
+.theme-romance .panel.spine{background:linear-gradient(180deg,#3b1a40,#2a1433 60%,#1e0e25)}
+.theme-romance .safe.f{padding:11cqw 11cqw 9cqw;align-items:center;text-align:center}
+.theme-romance .f-series{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.3em;font-size:2.6cqw;color:var(--accent)}
+.theme-romance .f-titlebox{--fs:min(15cqw,9.6cqh);margin-top:6cqh;max-height:44cqh;width:100%}
+.theme-romance .f-title{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery","Reem Kufi","Noto Naskh Arabic",cursive;font-weight:400;font-size:1em;line-height:1.08;color:var(--accent);text-shadow:0 .03em .12em rgba(40,8,40,.45)}
+.theme-romance .f-title::after{content:"";display:block;width:36%;height:1px;margin:.32em auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.theme-romance .f-subtitle{font-style:italic;font-size:.22em;margin-top:.5em;line-height:1.3;color:#fde9ee}
+.theme-romance .f-author{margin-top:auto;font-family:Marcellus,Georgia,"Noto Naskh Arabic",serif;text-transform:uppercase;letter-spacing:.32em;font-size:min(4.2cqw,3cqh);color:#fff;padding-inline-start:.32em}
+.theme-romance .art-veil{background:linear-gradient(180deg,rgba(42,20,51,.55),rgba(42,20,51,.1) 45%,rgba(42,20,51,.8))}
+.theme-romance .safe.b{padding:.5in .45in .1in;text-align:center;align-items:center}
+.theme-romance .b-copy{--fs:11.5pt;line-height:1.5;color:#f6e6ea;width:100%}
+.theme-romance .b-blurb p:first-child{font-style:italic;font-size:1.3em;line-height:1.3;color:var(--accent);margin-bottom:1em}
+.theme-romance .b-blurb p:first-child::before{content:"";display:block;width:3em;height:1px;margin:0 auto 1em;background:var(--accent)}
+.theme-romance .b-bio{margin-top:1.4em;font-size:.86em;color:#d9bfc8;font-style:italic}
+.theme-romance .b-foot{width:100%}
+.theme-romance .b-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.28em;font-size:9pt;color:var(--accent)}
+.theme-romance .spine-in{--fs:min(42cqw,3.2cqh);gap:1.4em}
+.theme-romance .s-title{font-family:"Pinyon Script","Snell Roundhand",cursive;font-size:1.45em;color:var(--accent)}
+.theme-romance .s-author{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.22em;font-size:.62em}
+.theme-romance .s-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.2em;font-size:.45em;color:var(--accent)}
+
+
+
+</style>
+</head>
+<body>
+<div class="bar" dir="ltr"><b>ملح على العتبة</b><span>5 × 8 in paperback · full cover 10.61 × 8.25 in · spine 0.36 in = 144 pages × 0.0025 in (cream paper) · bleed 0.125 in</span><button type="button" id="guides-toggle" aria-pressed="false">Guides (G)</button></div>
+<main class="stage"><div class="cover theme-romance" lang="ar" dir="rtl" style="width:10.61in;height:8.25in;--accent:#1d5c63" data-width-in="10.61" data-height-in="8.25" data-spine-in="0.36">
+<div class="ground"></div>
+<section class="panel back" style="left:5.485in;top:0;width:5.125in;height:8.25in"><div class="trimbox" style="left:0in;top:0.125in;width:5in;height:8in"><div class="safe b" style="left:0.125in;top:0.125in;width:4.75in;height:7.75in"><div class="b-copy" data-fitbox><div class="b-blurb"><p dir="auto">في هذه المجموعة تعود الشاعرة إلى بيت العائلة على البحر، وتكتب عن الأبواب التي بقيت مفتوحة، والملح الذي يبقى على العتبة بعد أن يرحل الجميع.</p>
+<p dir="auto">قصائد قصيرة عن الذاكرة والأمهات والمدن الساحلية.</p></div><div class="b-bio"><p dir="auto">نور الهدى صفدي شاعرة ومترجمة. هذه مجموعتها الشعرية الثانية.</p></div></div>
+<div class="b-foot"><p class="b-imprint" dir="auto">دار المرفأ</p></div></div><div class="barcode" style="left:0.25in;top:6.55in;width:2in;height:1.2in"></div></div></section>
+<section class="panel spine" style="left:5.125in;top:0;width:0.36in;height:8.25in"><div class="trimbox" style="left:0;top:0.125in;width:0.36in;height:8in"><div class="spine-in" data-fitbox style="left:0.0625in;right:0.0625in;top:0.375in;bottom:0.375in"><span class="s-author" dir="auto">نور الهدى صفدي</span><span class="s-title" dir="auto">ملح على العتبة</span></div></div></section>
+<section class="panel front" style="left:0in;top:0;width:5.125in;height:8.25in"><div class="art" aria-hidden="true"><svg viewBox="0 0 512.5 825" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="rom-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f0f2b"/><stop offset=".34" stop-color="#4e1f4c"/><stop offset=".6" stop-color="#a9436d"/><stop offset=".8" stop-color="#ec8f76"/><stop offset="1" stop-color="#ffcf9e"/></linearGradient>
+<radialGradient id="rom-sun"><stop offset="0" stop-color="#fff4d8"/><stop offset=".35" stop-color="#ffd59a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb08a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="512.5" height="825" fill="url(#rom-sky)"/>
+<circle cx="197.343" cy="652.5" r="208" fill="url(#rom-sun)"/>
+<circle cx="197.343" cy="652.5" r="65" fill="#fff1d6" opacity=".92"/>
+<circle cx="474.242" cy="332.629" r="5.666" fill="#fff" opacity="0.102"/><circle cx="260.959" cy="104.165" r="8.309" fill="#fff" opacity="0.135"/><circle cx="182.326" cy="16.679" r="24.187" fill="#fff" opacity="0.06"/><circle cx="462.676" cy="18.386" r="14.79" fill="#fff" opacity="0.073"/><circle cx="43.669" cy="113.87" r="6.126" fill="#fff" opacity="0.163"/><circle cx="174.423" cy="299.977" r="6.042" fill="#fff" opacity="0.142"/><circle cx="213.816" cy="139.769" r="16.139" fill="#fff" opacity="0.083"/><circle cx="159.044" cy="383.567" r="4.938" fill="#fff" opacity="0.173"/><circle cx="459.979" cy="193.092" r="10.267" fill="#fff" opacity="0.171"/><circle cx="493.033" cy="477.468" r="5.069" fill="#1d5c63" opacity="0.102"/><circle cx="213.955" cy="135.165" r="6.58" fill="#fff" opacity="0.152"/><circle cx="320.764" cy="618.676" r="10.963" fill="#fff" opacity="0.122"/><circle cx="307.362" cy="269.836" r="3.485" fill="#1d5c63" opacity="0.128"/><circle cx="156.424" cy="33.572" r="11.858" fill="#1d5c63" opacity="0.17"/><circle cx="495.357" cy="523.613" r="6.477" fill="#1d5c63" opacity="0.187"/><circle cx="493.008" cy="189.269" r="3.124" fill="#1d5c63" opacity="0.104"/><circle cx="366.424" cy="15.592" r="4.177" fill="#fff" opacity="0.114"/><circle cx="234.076" cy="597.534" r="12.489" fill="#fff" opacity="0.201"/><circle cx="449.686" cy="203.527" r="3.314" fill="#fff" opacity="0.184"/><circle cx="85.647" cy="253.515" r="5.748" fill="#fff" opacity="0.089"/><circle cx="77.406" cy="427.786" r="13.12" fill="#fff" opacity="0.092"/><circle cx="92.102" cy="44.469" r="8.425" fill="#1d5c63" opacity="0.118"/><circle cx="203.273" cy="417.571" r="3.173" fill="#fff" opacity="0.141"/><circle cx="498.855" cy="371.576" r="6.475" fill="#1d5c63" opacity="0.128"/><circle cx="150.448" cy="285.897" r="13.516" fill="#fff" opacity="0.134"/><circle cx="340.143" cy="100.738" r="8.604" fill="#fff" opacity="0.111"/><circle cx="67.264" cy="233.04" r="14.154" fill="#fff" opacity="0.114"/><circle cx="314.731" cy="410.943" r="16.526" fill="#fff" opacity="0.134"/><circle cx="276.591" cy="84.513" r="3.731" fill="#fff" opacity="0.2"/><circle cx="385.42" cy="304.043" r="10.172" fill="#1d5c63" opacity="0.114"/><circle cx="162.547" cy="509" r="13.721" fill="#fff" opacity="0.066"/><circle cx="135.557" cy="435.775" r="9.381" fill="#1d5c63" opacity="0.067"/><circle cx="35.748" cy="55.492" r="10.981" fill="#fff" opacity="0.178"/><circle cx="460.98" cy="578.142" r="8.998" fill="#fff" opacity="0.194"/>
+<path d="M0 825 L0 676.5 Q42.708 645.574 85.417 676.822 Q128.125 676.148 170.833 669.947 Q213.542 707.238 256.25 669.098 Q298.958 693.297 341.667 675.054 Q384.375 654.748 427.083 682.339 Q469.792 648.066 512.5 684.256 L512.5 825 Z" fill="#7a3159"/>
+<path d="M0 825 L0 716.5 Q42.708 742.908 85.417 712.326 Q128.125 732.533 170.833 718.973 Q213.542 698.67 256.25 723.347 Q298.958 690.928 341.667 721.425 Q384.375 720.649 427.083 714.976 Q469.792 744.292 512.5 709.927 L512.5 825 Z" fill="#4a1d45"/>
+<path d="M0 825 L0 756.5 Q42.708 733.008 85.417 757.062 Q128.125 754.95 170.833 751.777 Q213.542 779.162 256.25 750.834 Q298.958 770.175 341.667 755.1 Q384.375 741.154 427.083 760.653 Q469.792 734.615 512.5 762.388 L512.5 825 Z" fill="#2a1433"/>
+<g fill="none" stroke="#1d5c63" stroke-opacity=".75">
+<g stroke-width="1.125"><rect x="35" y="35" width="455" height="755"/></g><g stroke-width="0.563"><rect x="41.3" y="41.3" width="442.4" height="742.4"/></g>
+</g></svg></div><div class="trimbox" style="left:0.125in;top:0.125in;width:5in;height:8in"><div class="safe f" style="left:0.125in;top:0.125in;width:4.75in;height:7.75in">
+<div class="f-titlebox" data-fitbox style="--chars:6;--len:14"><h1 class="f-title" dir="auto"><span class="w">ملح</span> <span class="w">على</span> <span class="w">العتبة</span></h1><p class="f-subtitle" dir="auto">قصائد</p></div>
+<p class="f-author" dir="auto">نور الهدى صفدي</p></div></div></section>
+<svg class="guides" viewBox="0 0 10.61 8.25" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<style>.g-bleed{fill:#ff2d55;fill-opacity:.28}.g-trim{fill:none;stroke:#ff2d55;stroke-width:1.5px;vector-effect:non-scaling-stroke}.g-spine{stroke:#0a84ff;stroke-width:1.5px;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}.g-hinge{stroke:#bf5af2;stroke-width:1px;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.g-safe{fill:none;stroke:#00c7be;stroke-width:1.25px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}.g-bar{fill:#ff9f0a;fill-opacity:.25;stroke:#ff9f0a;stroke-width:1.5px;vector-effect:non-scaling-stroke}text{font-size:.11px;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:.025px;font-weight:700}.g-big{font-size:.16px}</style>
+<path class="g-bleed" fill-rule="evenodd" d="M0 0H10.61V8.25H0Z M0.125 0.125V8.125H10.485V0.125Z"/>
+<rect class="g-trim" x="0.125" y="0.125" width="10.36" height="8"/>
+<line class="g-spine" x1="5.125" y1="0" x2="5.125" y2="8.25"/><line class="g-spine" x1="5.485" y1="0" x2="5.485" y2="8.25"/>
+<rect class="g-safe" x="5.61" y="0.25" width="4.75" height="7.75"/><rect class="g-safe" x="0.25" y="0.25" width="4.75" height="7.75"/><rect class="g-safe" x="5.188" y="0.25" width="0.235" height="7.75"/>
+<rect class="g-bar" x="5.735" y="6.675" width="2" height="1.2"/>
+<text x="6.735" y="7.315" text-anchor="middle">barcode 2 × 1.2 in</text>
+<text x="7.985" y="0.545" text-anchor="middle" class="g-big">BACK</text><text x="2.625" y="0.545" text-anchor="middle" class="g-big">FRONT</text>
+<text x="5.305" y="8.005" text-anchor="middle">0.36 in</text>
+<text x="0.06" y="0.095" text-anchor="start">bleed 0.125 in</text>
+<text x="10.55" y="0.095" text-anchor="end">10.61 × 8.25 in</text>
+<text x="5.65" y="7.95" text-anchor="start">safe 0.125 in</text>
+</svg>
+</div></main>
+<script>function fitAll(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var s=1;b.style.setProperty('--fit','1');function over(){var cs=getComputedStyle(b),f=parseFloat,room=b.clientHeight-f(cs.paddingTop)-f(cs.paddingBottom),lo=1e9,hi=-1e9;for(var i=0;i<b.children.length;i++){var c=b.children[i],m=getComputedStyle(c);lo=Math.min(lo,c.offsetTop-f(m.marginTop));hi=Math.max(hi,c.offsetTop+c.offsetHeight+f(m.marginBottom));}return (b.children.length&&(hi-lo)>room+1)||b.scrollWidth>b.clientWidth+Math.max(2,0.08*f(cs.fontSize));}while(over()&&s>0.4){s=Math.round((s-0.025)*1000)/1000;b.style.setProperty('--fit',String(s));}b.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});var h=document.documentElement;h.setAttribute('data-fit',bad?'overflow':'ok');h.setAttribute('data-scale',String(min));}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);addEventListener('load',fitAll);addEventListener('beforeprint',fitAll);(function(){var h=document.documentElement,b=document.getElementById('guides-toggle');function set(on){h.classList.toggle('show-guides',on);if(b)b.setAttribute('aria-pressed',String(on));}
+if(b)b.addEventListener('click',function(){set(!h.classList.contains('show-guides'))});addEventListener('keydown',function(e){if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)set(!h.classList.contains('show-guides'))});
+var st=document.querySelector('.stage'),c=st&&st.querySelector('.cover');function zoom(){if(!c)return;st.style.zoom='1';var w=c.getBoundingClientRect().width,z=Math.min(1,(innerWidth-40)/w);st.style.zoom=String(z);}
+zoom();addEventListener('resize',zoom);addEventListener('beforeprint',function(){st.style.zoom='1'});addEventListener('afterprint',zoom);})();</script>
+</body>
+</html>

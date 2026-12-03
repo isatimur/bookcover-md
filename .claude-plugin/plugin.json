@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "bookcover-md",
+  "displayName": "Book cover",
+  "version": "0.1.0",
+  "description": "Describe your book, get a print-ready cover with the right spine width, and an ebook cover to match. Full wrap with KDP spine math, bleed and safe-area guides, five themes, 1600 x 2560 ebook cover and 3D mockup. Install: /plugin marketplace add isatimur/bookcover-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/bookcover-md/",
+  "repository": "https://github.com/isatimur/bookcover-md",
+  "license": "MIT",
+  "keywords": ["book-cover", "kdp", "print-on-demand", "spine-width", "ebook", "agent-skill", "claude-code", "claude-skill"]
+}

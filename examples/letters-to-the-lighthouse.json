@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/bookcover-md.schema.json",
+  "title": "Letters to the Lighthouse",
+  "subtitle": "A Saltmarsh Bay novel",
+  "author": "Elodie Fairweather",
+  "blurb": "She came to Saltmarsh Bay to sell her late aunt's cottage. She did not plan to stay for the summer.\n\nIn a tin under the floorboards, Wren Ashby finds forty years of letters addressed to the lighthouse keeper, and never posted. The lighthouse has been dark for decades. Its new owner, a quiet boat-builder named Theo, is in no hurry to let her in.\n\nA warm, funny love story about second chances, small towns and the words we keep for later.",
+  "author_bio": "Elodie Fairweather writes love stories set by the sea. She swims all year round and regrets it every January.",
+  "publisher": "Harbourlight Press",
+  "trim": "5x8",
+  "pages": 296,
+  "paper": "cream",
+  "binding": "paperback",
+  "theme": "romance",
+  "lang": "en",
+  "mood": "warm seaside romance"
+}

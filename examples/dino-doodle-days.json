@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/bookcover-md.schema.json",
+  "title": "Dino Doodle Days",
+  "subtitle": "A colouring book for ages 4 to 8",
+  "author": "Pip Marlowe",
+  "blurb": "Stomp, roar and colour!\n\nThirty big, friendly dinosaurs are waiting for their colours: a triceratops at the bakery, a stegosaurus on a scooter, and a T. rex who just wants a hug.\n\nThick outlines for little hands. One picture per page, printed on one side only, so markers never bleed through.",
+  "author_bio": "Pip Marlowe draws dinosaurs, robots and very hungry snails, and tests every page on a panel of small, honest critics.",
+  "publisher": "Puddle Jump Books",
+  "trim": "8.5x11",
+  "pages": 64,
+  "paper": "white",
+  "binding": "paperback",
+  "theme": "picture-book",
+  "lang": "en-GB",
+  "mood": "bright, playful kids' colouring book"
+}

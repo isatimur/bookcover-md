@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letters to the Lighthouse: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;display=swap">
+<style>
+@page{size:10.99in 8.25in;margin:0}
+:root{--page-w:10.99in;--page-h:8.25in}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#2a2b2e;color:#e9e9e6;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cover{position:relative;overflow:hidden;flex:none}
+.cover .ground{position:absolute;inset:0}
+.panel{position:absolute;overflow:hidden}
+.art{position:absolute;inset:0;overflow:hidden}
+.art>svg,.art-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art-img{object-fit:cover}
+.art-veil{position:absolute;inset:0}
+.trimbox{position:absolute;container-type:size}
+.safe{position:absolute;display:flex;flex-direction:column;min-width:0;min-height:0}
+.safe p,.safe h1{overflow-wrap:break-word}
+[data-fitbox]{font-size:calc(var(--fit,1) * var(--fs,4cqw));overflow:hidden;min-height:0;min-width:0}
+.f-title .w{white-space:nowrap}
+.b-copy p+p{margin-top:.75em}
+.cover[dir="rtl"] *{font-style:normal!important;letter-spacing:0!important}
+.b-copy{flex:1 1 auto}
+.b-foot{flex:none;margin-top:auto;height:1.5in;display:flex;align-items:flex-end;justify-content:flex-start}
+.barcode{position:absolute;background:#fff;display:grid;place-items:center}
+.barcode .ean13{width:100%;height:100%}
+.barcode .ean13 text{font-family:"OCR B","OCR-B",ui-monospace,"SF Mono",Menlo,monospace;fill:#000}
+.spine-in{position:absolute;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:.9em;white-space:nowrap;text-align:center}
+.spine-in>*{flex:none;line-height:1.12}
+.guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+html.show-guides .guides{display:block}
+.guides text{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px 20px;background:#17181a;border-bottom:1px solid #3a3b3f}
+.bar b{font-weight:600}
+.bar span{color:#a9aaa6}
+.bar button{font:inherit;color:#17181a;background:#f2f1ec;border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:#ffd60a}
+.bar button:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.stage{padding:28px 20px 48px;display:flex;justify-content:center}
+.stage>.cover{box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45)}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);background:none}
+  .bar{display:none}
+  .stage{padding:0;display:block;zoom:1!important}
+  .stage>.cover{box-shadow:none}
+}
+
+.mock{position:relative;width:calc(var(--fw) * 1.12 + var(--d));height:calc(var(--fh) * 1.1);perspective:2600px;perspective-origin:50% 40%}
+.mock-book{position:absolute;left:calc(var(--d) + 4%);top:3%;width:var(--fw);height:var(--fh);transform-style:preserve-3d;transform:rotateY(26deg) rotateX(2deg)}
+.mock-front,.mock-spine,.mock-pages{position:absolute;top:0;height:var(--fh);backface-visibility:hidden}
+.mock-front{left:0;width:var(--fw);transform:translateZ(calc(var(--d) / 2));border-radius:0 3px 3px 0;overflow:hidden}
+.mock-spine{left:calc(var(--d) * -1);width:var(--d);transform-origin:right center;transform:translateZ(calc(var(--d) / 2)) rotateY(-90deg);overflow:hidden}
+.mock-pages{left:var(--fw);width:var(--d);transform-origin:left center;transform:translateZ(calc(var(--d) / 2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#dcd8cf 1px 2px)}
+.mock-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.2%,rgba(0,0,0,.1) 2.6%,rgba(255,255,255,0) 5%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(0,0,0,.08))}
+.mock-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 40%,rgba(255,255,255,.08))}
+.mock-floor{position:absolute;left:8%;right:2%;bottom:2.5%;height:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:-1}
+
+.theme-picture-book{color:#1d2b64;font-family:"Baloo 2","Chalkboard SE","Comic Sans MS","Noto Naskh Arabic","Noto Sans JP",sans-serif}
+.theme-picture-book .ground{background:radial-gradient(ellipse 34% 16% at 18% 100%,#7fd35b 98%,transparent 100%),radial-gradient(ellipse 40% 19% at 46% 104%,#3fb65a 98%,transparent 100%),radial-gradient(circle at 1.2% 1.2%,rgba(255,255,255,.55) .045in,transparent .05in) 0 0/.36in .36in,#6cc8ff}
+.theme-picture-book .panel.spine{background:var(--accent)}
+.theme-picture-book .safe.f{padding:4cqw 5cqw 5cqw;align-items:center;text-align:center}
+.theme-picture-book .f-series{font-weight:700;font-size:min(3.6cqw,2.8cqh);background:#fff;border-radius:99px;padding:.15em .9em .05em;margin-bottom:1.5cqh;box-shadow:0 .12em 0 rgba(29,43,100,.2)}
+.theme-picture-book .f-titlebox{--fs:min(14.5cqw,10.5cqh);max-height:44cqh;width:100%;display:flex;flex-direction:column;align-items:center}
+.theme-picture-book .f-title{font-weight:800;font-size:1em;line-height:1.02;letter-spacing:.01em;-webkit-text-stroke:.16em #fff;paint-order:stroke fill;text-shadow:0 .07em 0 rgba(29,43,100,.35)}
+.theme-picture-book .f-title .l{display:inline-block;transform:rotate(-4deg) translateY(.02em)}
+.theme-picture-book .f-title .l.up{transform:rotate(4deg) translateY(-.04em)}
+.theme-picture-book .f-title .c0{color:#ff4f6d}
+.theme-picture-book .f-title .c1{color:#ff9f1c}
+.theme-picture-book .f-title .c2{color:#1fb37e}
+.theme-picture-book .f-title .c3{color:#2f7dff}
+.theme-picture-book .f-title .c4{color:#9b5cff}
+.theme-picture-book .f-subtitle{display:block;width:fit-content;font-weight:700;font-size:max(.2em,3.4cqw);line-height:1.1;margin-top:.45em;color:#fff;background:#1d2b64;padding:.28em .9em .18em;border-radius:.4em;transform:rotate(-2deg)}
+.theme-picture-book .f-author{margin-top:auto;font-weight:700;font-size:min(4.4cqw,3.4cqh);color:#1d2b64;background:#ffd23f;border:.18em solid #fff;padding:.2em 1em .05em;border-radius:99px;box-shadow:0 .15em 0 rgba(29,43,100,.25)}
+.theme-picture-book .art-veil{background:linear-gradient(180deg,rgba(255,255,255,.4),rgba(255,255,255,0) 40%)}
+.theme-picture-book .safe.b{padding:.4in .4in .1in}
+.theme-picture-book .b-copy{--fs:12.5pt;line-height:1.35;background:#fff;border-radius:.22in;padding:.26in .3in;box-shadow:0 .06in 0 rgba(29,43,100,.18);flex:0 1 auto;max-height:100%}
+.theme-picture-book .b-blurb p:first-child{font-weight:800;font-size:1.35em;line-height:1.1;color:var(--accent)}
+.theme-picture-book .b-bio{margin-top:1em;padding-top:.8em;border-top:.1em dashed #9fb3e6;font-size:.82em;font-weight:500}
+.theme-picture-book .b-imprint{font-weight:700;font-size:10pt;background:#1d2b64;color:#fff;border-radius:99px;padding:.25em 1em .1em}
+.theme-picture-book .barcode{border-radius:.06in}
+.theme-picture-book .spine-in{--fs:min(46cqw,3.4cqh);color:#fff;gap:1.2em}
+.theme-picture-book .s-title{font-weight:800;font-size:1.1em}
+.theme-picture-book .s-author{font-weight:600;font-size:.7em}
+.theme-picture-book .s-imprint{font-weight:600;font-size:.55em}
+
+
+
+</style>
+</head>
+<body>
+<div class="bar" dir="ltr"><b>Letters to the Lighthouse</b><span>5 × 8 in paperback · full cover 10.99 × 8.25 in · spine 0.74 in = 296 pages × 0.0025 in (cream paper) · bleed 0.125 in</span><button type="button" id="guides-toggle" aria-pressed="false">Guides (G)</button></div>
+<main class="stage"><div class="cover theme-picture-book" lang="en" dir="ltr" style="width:10.99in;height:8.25in;--accent:#ff4f6d" data-width-in="10.99" data-height-in="8.25" data-spine-in="0.74">
+<div class="ground"></div>
+<section class="panel back" style="left:0in;top:0;width:5.125in;height:8.25in"><div class="trimbox" style="left:0.125in;top:0.125in;width:5in;height:8in"><div class="safe b" style="left:0.125in;top:0.125in;width:4.75in;height:7.75in"><div class="b-copy" data-fitbox><div class="b-blurb"><p dir="auto">She came to Saltmarsh Bay to sell her late aunt&#39;s cottage. She did not plan to stay for the summer.</p>
+<p dir="auto">In a tin under the floorboards, Wren Ashby finds forty years of letters addressed to the lighthouse keeper, and never posted. The lighthouse has been dark for decades. Its new owner, a quiet boat-builder named Theo, is in no hurry to let her in.</p>
+<p dir="auto">A warm, funny love story about second chances, small towns and the words we keep for later.</p></div><div class="b-bio"><p dir="auto">Elodie Fairweather writes love stories set by the sea. She swims all year round and regrets it every January.</p></div></div>
+<div class="b-foot"><p class="b-imprint" dir="auto">Harbourlight Press</p></div></div><div class="barcode" style="left:2.75in;top:6.55in;width:2in;height:1.2in"></div></div></section>
+<section class="panel spine" style="left:5.125in;top:0;width:0.74in;height:8.25in"><div class="trimbox" style="left:0;top:0.125in;width:0.74in;height:8in"><div class="spine-in" data-fitbox style="left:0.0625in;right:0.0625in;top:0.375in;bottom:0.375in"><span class="s-author" dir="auto">Elodie Fairweather</span><span class="s-title" dir="auto">Letters to the Lighthouse</span><span class="s-imprint" dir="auto">Harbourlight Press</span></div></div></section>
+<section class="panel front" style="left:5.865in;top:0;width:5.125in;height:8.25in"><div class="art" aria-hidden="true"><svg viewBox="0 0 512.5 825" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="pb-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fc4ff"/><stop offset=".7" stop-color="#bdeeff"/></linearGradient></defs>
+<rect width="512.5" height="825" fill="url(#pb-sky)"/>
+<rect x="470.848" y="373.097" width="11" height="4" rx="2" fill="#1fb37e" transform="rotate(83.169 470.848 373.097)"/><rect x="151.085" y="105.588" width="11" height="4" rx="2" fill="#9b5cff" transform="rotate(121.364 151.085 105.588)"/><circle cx="92.655" cy="226.242" r="3.058" fill="#9b5cff"/><circle cx="29.413" cy="271.95" r="3.27" fill="#9b5cff"/><rect x="313.273" y="52.592" width="11" height="4" rx="2" fill="#1fb37e" transform="rotate(42.118 313.273 52.592)"/><rect x="465.34" y="357.608" width="11" height="4" rx="2" fill="#2f7dff" transform="rotate(126.941 465.34 357.608)"/><rect x="435.812" y="330.016" width="11" height="4" rx="2" fill="#2f7dff" transform="rotate(101.334 435.812 330.016)"/><rect x="48.84" y="382.477" width="11" height="4" rx="2" fill="#9b5cff" transform="rotate(9.944 48.84 382.477)"/><circle cx="421.681" cy="300.035" r="4.233" fill="#ff9f1c"/><circle cx="266.029" cy="364.829" r="5.925" fill="#1fb37e"/><circle cx="180.058" cy="191.46" r="5.424" fill="#2f7dff"/><rect x="319.042" y="331.132" width="11" height="4" rx="2" fill="#1fb37e" transform="rotate(91.287 319.042 331.132)"/><circle cx="418.247" cy="227.742" r="4.512" fill="#ff4f6d"/><circle cx="464.423" cy="188.257" r="6.24" fill="#2f7dff"/><circle cx="340.334" cy="131.697" r="6.322" fill="#ff4f6d"/><rect x="103.219" y="224.868" width="11" height="4" rx="2" fill="#2f7dff" transform="rotate(147.995 103.219 224.868)"/><rect x="185.558" y="402.773" width="11" height="4" rx="2" fill="#1fb37e" transform="rotate(55.463 185.558 402.773)"/><circle cx="319.542" cy="243.891" r="5.501" fill="#1fb37e"/><circle cx="355.319" cy="426.281" r="5.04" fill="#1fb37e"/><circle cx="29.089" cy="411.717" r="4.933" fill="#ff4f6d"/><rect x="173.638" y="44.229" width="11" height="4" rx="2" fill="#9b5cff" transform="rotate(117.321 173.638 44.229)"/><circle cx="478.719" cy="370.679" r="5.581" fill="#1fb37e"/><circle cx="214.477" cy="129.529" r="3.786" fill="#2f7dff"/><circle cx="292.687" cy="372.138" r="4.112" fill="#2f7dff"/><rect x="427.566" y="274.64" width="11" height="4" rx="2" fill="#ff9f1c" transform="rotate(106.364 427.566 274.64)"/><circle cx="227.228" cy="330.192" r="4.127" fill="#1fb37e"/><rect x="223.745" y="359.657" width="11" height="4" rx="2" fill="#9b5cff" transform="rotate(9.692 223.745 359.657)"/><rect x="215.806" y="250.33" width="11" height="4" rx="2" fill="#1fb37e" transform="rotate(22.307 215.806 250.33)"/><circle cx="113.692" cy="124.077" r="3.601" fill="#2f7dff"/><circle cx="503.783" cy="378.178" r="2.678" fill="#9b5cff"/><circle cx="366.189" cy="479.274" r="4.857" fill="#1fb37e"/><rect x="144.403" y="130.899" width="11" height="4" rx="2" fill="#ff4f6d" transform="rotate(28.277 144.403 130.899)"/><rect x="352.58" y="26.099" width="11" height="4" rx="2" fill="#ff4f6d" transform="rotate(69.975 352.58 26.099)"/><rect x="495.862" y="413.801" width="11" height="4" rx="2" fill="#ff9f1c" transform="rotate(7.175 495.862 413.801)"/><rect x="262.96" y="120.558" width="11" height="4" rx="2" fill="#1fb37e" transform="rotate(139.28 262.96 120.558)"/><rect x="65.128" y="134.263" width="11" height="4" rx="2" fill="#1fb37e" transform="rotate(144.901 65.128 134.263)"/><circle cx="229.748" cy="335.955" r="2.656" fill="#ff4f6d"/><circle cx="443.917" cy="281.628" r="6.299" fill="#ff9f1c"/><circle cx="405.238" cy="157.863" r="6.07" fill="#2f7dff"/><circle cx="96.381" cy="285.785" r="2.961" fill="#9b5cff"/>
+<g stroke="#ffb000" stroke-width="8" stroke-linecap="round"><line x1="470" y1="460.5" x2="495" y2="460.5"/><line x1="463.301" y1="485.5" x2="484.952" y2="498"/><line x1="445" y1="503.801" x2="457.5" y2="525.452"/><line x1="420" y1="510.5" x2="420" y2="535.5"/><line x1="395" y1="503.801" x2="382.5" y2="525.452"/><line x1="376.699" y1="485.5" x2="355.048" y2="498"/><line x1="370" y1="460.5" x2="345" y2="460.5"/><line x1="376.699" y1="435.5" x2="355.048" y2="423"/><line x1="395" y1="417.199" x2="382.5" y2="395.548"/><line x1="420" y1="410.5" x2="420" y2="385.5"/><line x1="445" y1="417.199" x2="457.5" y2="395.548"/><line x1="463.301" y1="435.5" x2="484.952" y2="423"/></g>
+<circle cx="420" cy="460.5" r="40" fill="#ffd23f" stroke="#ff9f1c" stroke-width="4"/>
+<g fill="#fff"><circle cx="144.253" cy="412.5" r="25"/><circle cx="171.753" cy="418.75" r="20"/><circle cx="118.003" cy="420" r="17.5"/><rect x="101.753" y="420" width="90" height="17.5" rx="8.75"/></g>
+<g fill="#fff"><circle cx="350.91" cy="364.5" r="20"/><circle cx="372.91" cy="369.5" r="16"/><circle cx="329.91" cy="370.5" r="14"/><rect x="316.91" y="370.5" width="72" height="14" rx="7"/></g>
+<ellipse cx="75" cy="820" rx="275" ry="247.5" fill="#7fd35b"/>
+<ellipse cx="450" cy="858.5" rx="300" ry="270" fill="#3fb65a"/>
+<rect x="117.3" y="604.5" width="5.4" height="31.5" rx="2.25" fill="#8a5a3b"/><circle cx="120" cy="604.5" r="22.5" fill="#2a9d5c"/><circle cx="113.25" cy="597.75" r="6.3" fill="#fff" opacity=".35"/>
+<rect x="387.84" y="628.5" width="4.32" height="25.2" rx="1.8" fill="#8a5a3b"/><circle cx="390" cy="628.5" r="18" fill="#ff7a59"/><circle cx="384.6" cy="623.1" r="5.04" fill="#fff" opacity=".35"/>
+<ellipse cx="225" cy="1067" rx="425" ry="382.5" fill="#25a05b"/></svg></div><div class="trimbox" style="left:0in;top:0.125in;width:5in;height:8in"><div class="safe f" style="left:0.125in;top:0.125in;width:4.75in;height:7.75in">
+<div class="f-titlebox" data-fitbox style="--chars:10;--len:25"><h1 class="f-title" dir="auto"><span class="w"><span class="l c0">L</span><span class="l c1 up">e</span><span class="l c2">t</span><span class="l c3 up">t</span><span class="l c4">e</span><span class="l c0 up">r</span><span class="l c1">s</span></span> <span class="w"><span class="l c2 up">t</span><span class="l c3">o</span></span> <span class="w"><span class="l c4 up">t</span><span class="l c0">h</span><span class="l c1 up">e</span></span> <span class="w"><span class="l c2">L</span><span class="l c3 up">i</span><span class="l c4">g</span><span class="l c0 up">h</span><span class="l c1">t</span><span class="l c2 up">h</span><span class="l c3">o</span><span class="l c4 up">u</span><span class="l c0">s</span><span class="l c1 up">e</span></span></h1><p class="f-subtitle" dir="auto">A Saltmarsh Bay novel</p></div>
+<p class="f-author" dir="auto">Elodie Fairweather</p></div></div></section>
+<svg class="guides" viewBox="0 0 10.99 8.25" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<style>.g-bleed{fill:#ff2d55;fill-opacity:.28}.g-trim{fill:none;stroke:#ff2d55;stroke-width:1.5px;vector-effect:non-scaling-stroke}.g-spine{stroke:#0a84ff;stroke-width:1.5px;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}.g-hinge{stroke:#bf5af2;stroke-width:1px;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.g-safe{fill:none;stroke:#00c7be;stroke-width:1.25px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}.g-bar{fill:#ff9f0a;fill-opacity:.25;stroke:#ff9f0a;stroke-width:1.5px;vector-effect:non-scaling-stroke}text{font-size:.11px;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:.025px;font-weight:700}.g-big{font-size:.16px}</style>
+<path class="g-bleed" fill-rule="evenodd" d="M0 0H10.99V8.25H0Z M0.125 0.125V8.125H10.865V0.125Z"/>
+<rect class="g-trim" x="0.125" y="0.125" width="10.74" height="8"/>
+<line class="g-spine" x1="5.125" y1="0" x2="5.125" y2="8.25"/><line class="g-spine" x1="5.865" y1="0" x2="5.865" y2="8.25"/>
+<rect class="g-safe" x="0.25" y="0.25" width="4.75" height="7.75"/><rect class="g-safe" x="5.99" y="0.25" width="4.75" height="7.75"/><rect class="g-safe" x="5.188" y="0.25" width="0.615" height="7.75"/>
+<rect class="g-bar" x="2.875" y="6.675" width="2" height="1.2"/>
+<text x="3.875" y="7.315" text-anchor="middle">barcode 2 × 1.2 in</text>
+<text x="2.625" y="0.545" text-anchor="middle" class="g-big">BACK</text><text x="8.365" y="0.545" text-anchor="middle" class="g-big">FRONT</text>
+<text x="5.495" y="8.005" text-anchor="middle">0.74 in</text>
+<text x="0.06" y="0.095" text-anchor="start">bleed 0.125 in</text>
+<text x="10.93" y="0.095" text-anchor="end">10.99 × 8.25 in</text>
+<text x="0.29" y="7.95" text-anchor="start">safe 0.125 in</text>
+</svg>
+</div></main>
+<script>function fitAll(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var s=1;b.style.setProperty('--fit','1');function over(){var cs=getComputedStyle(b),f=parseFloat,room=b.clientHeight-f(cs.paddingTop)-f(cs.paddingBottom),lo=1e9,hi=-1e9;for(var i=0;i<b.children.length;i++){var c=b.children[i],m=getComputedStyle(c);lo=Math.min(lo,c.offsetTop-f(m.marginTop));hi=Math.max(hi,c.offsetTop+c.offsetHeight+f(m.marginBottom));}return (b.children.length&&(hi-lo)>room+1)||b.scrollWidth>b.clientWidth+Math.max(2,0.08*f(cs.fontSize));}while(over()&&s>0.4){s=Math.round((s-0.025)*1000)/1000;b.style.setProperty('--fit',String(s));}b.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});var h=document.documentElement;h.setAttribute('data-fit',bad?'overflow':'ok');h.setAttribute('data-scale',String(min));}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);addEventListener('load',fitAll);addEventListener('beforeprint',fitAll);(function(){var h=document.documentElement,b=document.getElementById('guides-toggle');function set(on){h.classList.toggle('show-guides',on);if(b)b.setAttribute('aria-pressed',String(on));}
+if(b)b.addEventListener('click',function(){set(!h.classList.contains('show-guides'))});addEventListener('keydown',function(e){if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)set(!h.classList.contains('show-guides'))});
+var st=document.querySelector('.stage'),c=st&&st.querySelector('.cover');function zoom(){if(!c)return;st.style.zoom='1';var w=c.getBoundingClientRect().width,z=Math.min(1,(innerWidth-40)/w);st.style.zoom=String(z);}
+zoom();addEventListener('resize',zoom);addEventListener('beforeprint',function(){st.style.zoom='1'});addEventListener('afterprint',zoom);})();</script>
+</body>
+</html>

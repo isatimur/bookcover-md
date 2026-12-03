@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-PT" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Casa das Marés: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;family=Marcellus&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap">
+<style>
+@page{size:12.03in 8.75in;margin:0}
+:root{--page-w:12.03in;--page-h:8.75in}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#2a2b2e;color:#e9e9e6;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cover{position:relative;overflow:hidden;flex:none}
+.cover .ground{position:absolute;inset:0}
+.panel{position:absolute;overflow:hidden}
+.art{position:absolute;inset:0;overflow:hidden}
+.art>svg,.art-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art-img{object-fit:cover}
+.art-veil{position:absolute;inset:0}
+.trimbox{position:absolute;container-type:size}
+.safe{position:absolute;display:flex;flex-direction:column;min-width:0;min-height:0}
+.safe p,.safe h1{overflow-wrap:break-word}
+[data-fitbox]{font-size:calc(var(--fit,1) * var(--fs,4cqw));overflow:hidden;min-height:0;min-width:0}
+.f-title .w{white-space:nowrap}
+.b-copy p+p{margin-top:.75em}
+.cover[dir="rtl"] *{font-style:normal!important;letter-spacing:0!important}
+.b-copy{flex:1 1 auto}
+.b-foot{flex:none;margin-top:auto;height:1.5in;display:flex;align-items:flex-end;justify-content:flex-start}
+.barcode{position:absolute;background:#fff;display:grid;place-items:center}
+.barcode .ean13{width:100%;height:100%}
+.barcode .ean13 text{font-family:"OCR B","OCR-B",ui-monospace,"SF Mono",Menlo,monospace;fill:#000}
+.spine-in{position:absolute;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:.9em;white-space:nowrap;text-align:center}
+.spine-in>*{flex:none;line-height:1.12}
+.guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+html.show-guides .guides{display:block}
+.guides text{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px 20px;background:#17181a;border-bottom:1px solid #3a3b3f}
+.bar b{font-weight:600}
+.bar span{color:#a9aaa6}
+.bar button{font:inherit;color:#17181a;background:#f2f1ec;border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:#ffd60a}
+.bar button:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.stage{padding:28px 20px 48px;display:flex;justify-content:center}
+.stage>.cover{box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45)}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);background:none}
+  .bar{display:none}
+  .stage{padding:0;display:block;zoom:1!important}
+  .stage>.cover{box-shadow:none}
+}
+
+.mock{position:relative;width:calc(var(--fw) * 1.12 + var(--d));height:calc(var(--fh) * 1.1);perspective:2600px;perspective-origin:50% 40%}
+.mock-book{position:absolute;left:calc(var(--d) + 4%);top:3%;width:var(--fw);height:var(--fh);transform-style:preserve-3d;transform:rotateY(26deg) rotateX(2deg)}
+.mock-front,.mock-spine,.mock-pages{position:absolute;top:0;height:var(--fh);backface-visibility:hidden}
+.mock-front{left:0;width:var(--fw);transform:translateZ(calc(var(--d) / 2));border-radius:0 3px 3px 0;overflow:hidden}
+.mock-spine{left:calc(var(--d) * -1);width:var(--d);transform-origin:right center;transform:translateZ(calc(var(--d) / 2)) rotateY(-90deg);overflow:hidden}
+.mock-pages{left:var(--fw);width:var(--d);transform-origin:left center;transform:translateZ(calc(var(--d) / 2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#dcd8cf 1px 2px)}
+.mock-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.2%,rgba(0,0,0,.1) 2.6%,rgba(255,255,255,0) 5%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(0,0,0,.08))}
+.mock-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 40%,rgba(255,255,255,.08))}
+.mock-floor{position:absolute;left:8%;right:2%;bottom:2.5%;height:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:-1}
+
+.theme-romance{color:#fbeff2;font-family:Lora,Georgia,"Noto Naskh Arabic","Frank Ruhl Libre","Noto Serif JP",serif}
+.theme-romance .ground{background:radial-gradient(90% 60% at 50% 30%,#4a2148,#2a1433 75%)}
+.theme-romance .panel.spine{background:linear-gradient(180deg,#3b1a40,#2a1433 60%,#1e0e25)}
+.theme-romance .safe.f{padding:11cqw 11cqw 9cqw;align-items:center;text-align:center}
+.theme-romance .f-series{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.3em;font-size:2.6cqw;color:var(--accent)}
+.theme-romance .f-titlebox{--fs:min(15cqw,9.6cqh);margin-top:6cqh;max-height:44cqh;width:100%}
+.theme-romance .f-title{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery","Reem Kufi","Noto Naskh Arabic",cursive;font-weight:400;font-size:1em;line-height:1.08;color:var(--accent);text-shadow:0 .03em .12em rgba(40,8,40,.45)}
+.theme-romance .f-title::after{content:"";display:block;width:36%;height:1px;margin:.32em auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.theme-romance .f-subtitle{font-style:italic;font-size:.22em;margin-top:.5em;line-height:1.3;color:#fde9ee}
+.theme-romance .f-author{margin-top:auto;font-family:Marcellus,Georgia,"Noto Naskh Arabic",serif;text-transform:uppercase;letter-spacing:.32em;font-size:min(4.2cqw,3cqh);color:#fff;padding-inline-start:.32em}
+.theme-romance .art-veil{background:linear-gradient(180deg,rgba(42,20,51,.55),rgba(42,20,51,.1) 45%,rgba(42,20,51,.8))}
+.theme-romance .safe.b{padding:.5in .45in .1in;text-align:center;align-items:center}
+.theme-romance .b-copy{--fs:11.5pt;line-height:1.5;color:#f6e6ea;width:100%}
+.theme-romance .b-blurb p:first-child{font-style:italic;font-size:1.3em;line-height:1.3;color:var(--accent);margin-bottom:1em}
+.theme-romance .b-blurb p:first-child::before{content:"";display:block;width:3em;height:1px;margin:0 auto 1em;background:var(--accent)}
+.theme-romance .b-bio{margin-top:1.4em;font-size:.86em;color:#d9bfc8;font-style:italic}
+.theme-romance .b-foot{width:100%}
+.theme-romance .b-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.28em;font-size:9pt;color:var(--accent)}
+.theme-romance .spine-in{--fs:min(42cqw,3.2cqh);gap:1.4em}
+.theme-romance .s-title{font-family:"Pinyon Script","Snell Roundhand",cursive;font-size:1.45em;color:var(--accent)}
+.theme-romance .s-author{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.22em;font-size:.62em}
+.theme-romance .s-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.2em;font-size:.45em;color:var(--accent)}
+
+
+
+</style>
+</head>
+<body>
+<div class="bar" dir="ltr"><b>A Casa das Marés</b><span>5.5 × 8.5 in paperback · full cover 12.03 × 8.75 in · spine 0.78 in = 312 pages × 0.0025 in (cream paper) · bleed 0.125 in</span><button type="button" id="guides-toggle" aria-pressed="false">Guides (G)</button></div>
+<main class="stage"><div class="cover theme-romance" lang="pt-PT" dir="ltr" style="width:12.03in;height:8.75in;--accent:#f0c98d" data-width-in="12.03" data-height-in="8.75" data-spine-in="0.78">
+<div class="ground"></div>
+<section class="panel back" style="left:0in;top:0;width:5.625in;height:8.75in"><div class="trimbox" style="left:0.125in;top:0.125in;width:5.5in;height:8.5in"><div class="safe b" style="left:0.125in;top:0.125in;width:5.25in;height:8.25in"><div class="b-copy" data-fitbox><div class="b-blurb"><p dir="auto">Todos os verões, a maré leva um pouco mais do quintal da avó Celeste.</p>
+<p dir="auto">Quando a casa de Vila do Sal fica vazia, três irmãs que não se falam há doze anos voltam para a esvaziar. Entre caixas de cartas, redes por remendar e um barco que nunca chegou a ser pintado, descobrem que a casa guardou mais do que a família quis lembrar.</p>
+<p dir="auto">Um romance sobre heranças, silêncios e o mar que tudo devolve.</p></div><div class="b-bio"><p dir="auto">Inês Valadares nasceu numa vila piscatória do norte e vive hoje entre o Porto e a costa. A Casa das Marés é o seu primeiro romance.</p></div></div>
+<div class="b-foot"><p class="b-imprint" dir="auto">Edições Maré Baixa</p></div></div><div class="barcode" style="left:3.25in;top:7.05in;width:2in;height:1.2in"></div></div></section>
+<section class="panel spine" style="left:5.625in;top:0;width:0.78in;height:8.75in"><div class="trimbox" style="left:0;top:0.125in;width:0.78in;height:8.5in"><div class="spine-in" data-fitbox style="left:0.0625in;right:0.0625in;top:0.375in;bottom:0.375in"><span class="s-author" dir="auto">Inês Valadares</span><span class="s-title" dir="auto">A Casa das Marés</span><span class="s-imprint" dir="auto">Edições Maré Baixa</span></div></div></section>
+<section class="panel front" style="left:6.405in;top:0;width:5.625in;height:8.75in"><div class="art" aria-hidden="true"><svg viewBox="0 0 562.5 875" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="rom-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f0f2b"/><stop offset=".34" stop-color="#4e1f4c"/><stop offset=".6" stop-color="#a9436d"/><stop offset=".8" stop-color="#ec8f76"/><stop offset="1" stop-color="#ffcf9e"/></linearGradient>
+<radialGradient id="rom-sun"><stop offset="0" stop-color="#fff4d8"/><stop offset=".35" stop-color="#ffd59a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb08a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="562.5" height="875" fill="url(#rom-sky)"/>
+<circle cx="237.447" cy="692.5" r="228.8" fill="url(#rom-sun)"/>
+<circle cx="237.447" cy="692.5" r="71.5" fill="#fff1d6" opacity=".92"/>
+<circle cx="215.222" cy="648.692" r="16.902" fill="#fff" opacity="0.061"/><circle cx="146.399" cy="284.617" r="9.757" fill="#f0c98d" opacity="0.192"/><circle cx="278.736" cy="574.319" r="13.969" fill="#f0c98d" opacity="0.174"/><circle cx="163.728" cy="538.245" r="4.494" fill="#f0c98d" opacity="0.085"/><circle cx="453.859" cy="131.51" r="7.604" fill="#f0c98d" opacity="0.073"/><circle cx="201.922" cy="320.351" r="8.212" fill="#f0c98d" opacity="0.175"/><circle cx="191.384" cy="465.45" r="7.673" fill="#fff" opacity="0.073"/><circle cx="511.088" cy="10.803" r="6.842" fill="#f0c98d" opacity="0.078"/><circle cx="505.594" cy="260.595" r="16.359" fill="#fff" opacity="0.175"/><circle cx="191.342" cy="395.385" r="18.778" fill="#fff" opacity="0.163"/><circle cx="486.657" cy="362.227" r="4.721" fill="#f0c98d" opacity="0.158"/><circle cx="11.166" cy="160.24" r="9.955" fill="#fff" opacity="0.149"/><circle cx="225.188" cy="597.443" r="4.663" fill="#fff" opacity="0.123"/><circle cx="342.423" cy="343.145" r="4.172" fill="#fff" opacity="0.071"/><circle cx="461.305" cy="294.021" r="15.405" fill="#fff" opacity="0.105"/><circle cx="401.885" cy="45.597" r="13.337" fill="#f0c98d" opacity="0.18"/><circle cx="414.229" cy="141.792" r="13.558" fill="#fff" opacity="0.166"/><circle cx="375.019" cy="481.308" r="21.098" fill="#fff" opacity="0.067"/><circle cx="152.273" cy="7.282" r="8.318" fill="#fff" opacity="0.059"/><circle cx="508.256" cy="655.297" r="19.378" fill="#f0c98d" opacity="0.078"/><circle cx="134.714" cy="597.938" r="16.129" fill="#f0c98d" opacity="0.137"/><circle cx="316.56" cy="137.826" r="6.924" fill="#fff" opacity="0.167"/><circle cx="206.38" cy="496.67" r="26.84" fill="#fff" opacity="0.071"/><circle cx="465.509" cy="649.312" r="8.671" fill="#fff" opacity="0.125"/><circle cx="393.111" cy="589.302" r="11.921" fill="#fff" opacity="0.054"/><circle cx="186.415" cy="238.375" r="11.367" fill="#f0c98d" opacity="0.135"/><circle cx="264.84" cy="224.88" r="20.627" fill="#f0c98d" opacity="0.07"/><circle cx="473.409" cy="140.311" r="11.991" fill="#f0c98d" opacity="0.205"/><circle cx="110.959" cy="450.841" r="5.353" fill="#f0c98d" opacity="0.186"/><circle cx="496.126" cy="120.933" r="11.758" fill="#f0c98d" opacity="0.195"/><circle cx="482.672" cy="378.018" r="12.139" fill="#fff" opacity="0.167"/><circle cx="305.977" cy="459.709" r="3.558" fill="#f0c98d" opacity="0.141"/><circle cx="525.989" cy="284.514" r="8.941" fill="#f0c98d" opacity="0.114"/><circle cx="239.69" cy="555.763" r="5.147" fill="#fff" opacity="0.089"/>
+<path d="M0 875 L0 718 Q46.875 684.345 93.75 719.333 Q140.625 713.651 187.5 711.656 Q234.375 749.328 281.25 709.812 Q328.125 739.11 375 715.496 Q421.875 697.965 468.75 723.482 Q515.625 686.172 562.5 726.428 L562.5 875 Z" fill="#7a3159"/>
+<path d="M0 875 L0 760.5 Q46.875 769.241 93.75 766.646 Q140.625 735.438 187.5 767.345 Q234.375 738.35 281.25 761.751 Q328.125 773.712 375 755.007 Q421.875 789.718 468.75 753.313 Q515.625 762.919 562.5 758.227 L562.5 875 Z" fill="#4a1d45"/>
+<path d="M0 875 L0 803 Q46.875 812.536 93.75 807.944 Q140.625 782.763 187.5 809.058 Q234.375 782.637 281.25 804.602 Q328.125 812.343 375 798.674 Q421.875 828.361 468.75 796.723 Q515.625 807.225 562.5 800.543 L562.5 875 Z" fill="#2a1433"/>
+<g fill="none" stroke="#f0c98d" stroke-opacity=".75">
+<g stroke-width="1.238"><rect x="24.75" y="37.25" width="500.5" height="800.5"/></g><g stroke-width="0.619"><rect x="31.68" y="44.18" width="486.64" height="786.64"/></g>
+</g></svg></div><div class="trimbox" style="left:0in;top:0.125in;width:5.5in;height:8.5in"><div class="safe f" style="left:0.125in;top:0.125in;width:5.25in;height:8.25in">
+<div class="f-titlebox" data-fitbox style="--chars:5;--len:16"><h1 class="f-title" dir="auto"><span class="w">A</span> <span class="w">Casa</span> <span class="w">das</span> <span class="w">Marés</span></h1><p class="f-subtitle" dir="auto">Romance</p></div>
+<p class="f-author" dir="auto">Inês Valadares</p></div></div></section>
+<svg class="guides" viewBox="0 0 12.03 8.75" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<style>.g-bleed{fill:#ff2d55;fill-opacity:.28}.g-trim{fill:none;stroke:#ff2d55;stroke-width:1.5px;vector-effect:non-scaling-stroke}.g-spine{stroke:#0a84ff;stroke-width:1.5px;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}.g-hinge{stroke:#bf5af2;stroke-width:1px;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.g-safe{fill:none;stroke:#00c7be;stroke-width:1.25px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}.g-bar{fill:#ff9f0a;fill-opacity:.25;stroke:#ff9f0a;stroke-width:1.5px;vector-effect:non-scaling-stroke}text{font-size:.11px;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:.025px;font-weight:700}.g-big{font-size:.16px}</style>
+<path class="g-bleed" fill-rule="evenodd" d="M0 0H12.03V8.75H0Z M0.125 0.125V8.625H11.905V0.125Z"/>
+<rect class="g-trim" x="0.125" y="0.125" width="11.78" height="8.5"/>
+<line class="g-spine" x1="5.625" y1="0" x2="5.625" y2="8.75"/><line class="g-spine" x1="6.405" y1="0" x2="6.405" y2="8.75"/>
+<rect class="g-safe" x="0.25" y="0.25" width="5.25" height="8.25"/><rect class="g-safe" x="6.53" y="0.25" width="5.25" height="8.25"/><rect class="g-safe" x="5.688" y="0.25" width="0.655" height="8.25"/>
+<rect class="g-bar" x="3.375" y="7.175" width="2" height="1.2"/>
+<text x="4.375" y="7.815" text-anchor="middle">barcode 2 × 1.2 in</text>
+<text x="2.875" y="0.545" text-anchor="middle" class="g-big">BACK</text><text x="9.155" y="0.545" text-anchor="middle" class="g-big">FRONT</text>
+<text x="6.015" y="8.505" text-anchor="middle">0.78 in</text>
+<text x="0.06" y="0.095" text-anchor="start">bleed 0.125 in</text>
+<text x="11.97" y="0.095" text-anchor="end">12.03 × 8.75 in</text>
+<text x="0.29" y="8.45" text-anchor="start">safe 0.125 in</text>
+</svg>
+</div></main>
+<script>function fitAll(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var s=1;b.style.setProperty('--fit','1');function over(){var cs=getComputedStyle(b),f=parseFloat,room=b.clientHeight-f(cs.paddingTop)-f(cs.paddingBottom),lo=1e9,hi=-1e9;for(var i=0;i<b.children.length;i++){var c=b.children[i],m=getComputedStyle(c);lo=Math.min(lo,c.offsetTop-f(m.marginTop));hi=Math.max(hi,c.offsetTop+c.offsetHeight+f(m.marginBottom));}return (b.children.length&&(hi-lo)>room+1)||b.scrollWidth>b.clientWidth+Math.max(2,0.08*f(cs.fontSize));}while(over()&&s>0.4){s=Math.round((s-0.025)*1000)/1000;b.style.setProperty('--fit',String(s));}b.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});var h=document.documentElement;h.setAttribute('data-fit',bad?'overflow':'ok');h.setAttribute('data-scale',String(min));}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);addEventListener('load',fitAll);addEventListener('beforeprint',fitAll);(function(){var h=document.documentElement,b=document.getElementById('guides-toggle');function set(on){h.classList.toggle('show-guides',on);if(b)b.setAttribute('aria-pressed',String(on));}
+if(b)b.addEventListener('click',function(){set(!h.classList.contains('show-guides'))});addEventListener('keydown',function(e){if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)set(!h.classList.contains('show-guides'))});
+var st=document.querySelector('.stage'),c=st&&st.querySelector('.cover');function zoom(){if(!c)return;st.style.zoom='1';var w=c.getBoundingClientRect().width,z=Math.min(1,(innerWidth-40)/w);st.style.zoom=String(z);}
+zoom();addEventListener('resize',zoom);addEventListener('beforeprint',function(){st.style.zoom='1'});addEventListener('afterprint',zoom);})();</script>
+</body>
+</html>

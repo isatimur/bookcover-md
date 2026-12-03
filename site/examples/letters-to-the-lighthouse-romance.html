@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letters to the Lighthouse: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;family=Marcellus&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap">
+<style>
+@page{size:10.99in 8.25in;margin:0}
+:root{--page-w:10.99in;--page-h:8.25in}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#2a2b2e;color:#e9e9e6;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cover{position:relative;overflow:hidden;flex:none}
+.cover .ground{position:absolute;inset:0}
+.panel{position:absolute;overflow:hidden}
+.art{position:absolute;inset:0;overflow:hidden}
+.art>svg,.art-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.art-img{object-fit:cover}
+.art-veil{position:absolute;inset:0}
+.trimbox{position:absolute;container-type:size}
+.safe{position:absolute;display:flex;flex-direction:column;min-width:0;min-height:0}
+.safe p,.safe h1{overflow-wrap:break-word}
+[data-fitbox]{font-size:calc(var(--fit,1) * var(--fs,4cqw));overflow:hidden;min-height:0;min-width:0}
+.f-title .w{white-space:nowrap}
+.b-copy p+p{margin-top:.75em}
+.cover[dir="rtl"] *{font-style:normal!important;letter-spacing:0!important}
+.b-copy{flex:1 1 auto}
+.b-foot{flex:none;margin-top:auto;height:1.5in;display:flex;align-items:flex-end;justify-content:flex-start}
+.barcode{position:absolute;background:#fff;display:grid;place-items:center}
+.barcode .ean13{width:100%;height:100%}
+.barcode .ean13 text{font-family:"OCR B","OCR-B",ui-monospace,"SF Mono",Menlo,monospace;fill:#000}
+.spine-in{position:absolute;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:.9em;white-space:nowrap;text-align:center}
+.spine-in>*{flex:none;line-height:1.12}
+.guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:none}
+html.show-guides .guides{display:block}
+.guides text{font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px 20px;background:#17181a;border-bottom:1px solid #3a3b3f}
+.bar b{font-weight:600}
+.bar span{color:#a9aaa6}
+.bar button{font:inherit;color:#17181a;background:#f2f1ec;border:0;border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:#ffd60a}
+.bar button:focus-visible{outline:2px solid #ffd60a;outline-offset:2px}
+.stage{padding:28px 20px 48px;display:flex;justify-content:center}
+.stage>.cover{box-shadow:0 2px 4px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.45)}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h);background:none}
+  .bar{display:none}
+  .stage{padding:0;display:block;zoom:1!important}
+  .stage>.cover{box-shadow:none}
+}
+
+.mock{position:relative;width:calc(var(--fw) * 1.12 + var(--d));height:calc(var(--fh) * 1.1);perspective:2600px;perspective-origin:50% 40%}
+.mock-book{position:absolute;left:calc(var(--d) + 4%);top:3%;width:var(--fw);height:var(--fh);transform-style:preserve-3d;transform:rotateY(26deg) rotateX(2deg)}
+.mock-front,.mock-spine,.mock-pages{position:absolute;top:0;height:var(--fh);backface-visibility:hidden}
+.mock-front{left:0;width:var(--fw);transform:translateZ(calc(var(--d) / 2));border-radius:0 3px 3px 0;overflow:hidden}
+.mock-spine{left:calc(var(--d) * -1);width:var(--d);transform-origin:right center;transform:translateZ(calc(var(--d) / 2)) rotateY(-90deg);overflow:hidden}
+.mock-pages{left:var(--fw);width:var(--d);transform-origin:left center;transform:translateZ(calc(var(--d) / 2)) rotateY(90deg);background:repeating-linear-gradient(90deg,#f4f1ea 0 1px,#dcd8cf 1px 2px)}
+.mock-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.2%,rgba(0,0,0,.1) 2.6%,rgba(255,255,255,0) 5%),linear-gradient(115deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%,rgba(0,0,0,.08))}
+.mock-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(0,0,0,.12) 40%,rgba(255,255,255,.08))}
+.mock-floor{position:absolute;left:8%;right:2%;bottom:2.5%;height:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.45),rgba(0,0,0,0) 70%);filter:blur(6px);z-index:-1}
+
+.theme-romance{color:#fbeff2;font-family:Lora,Georgia,"Noto Naskh Arabic","Frank Ruhl Libre","Noto Serif JP",serif}
+.theme-romance .ground{background:radial-gradient(90% 60% at 50% 30%,#4a2148,#2a1433 75%)}
+.theme-romance .panel.spine{background:linear-gradient(180deg,#3b1a40,#2a1433 60%,#1e0e25)}
+.theme-romance .safe.f{padding:11cqw 11cqw 9cqw;align-items:center;text-align:center}
+.theme-romance .f-series{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.3em;font-size:2.6cqw;color:var(--accent)}
+.theme-romance .f-titlebox{--fs:min(15cqw,9.6cqh);margin-top:6cqh;max-height:44cqh;width:100%}
+.theme-romance .f-title{font-family:"Pinyon Script","Snell Roundhand","Apple Chancery","Reem Kufi","Noto Naskh Arabic",cursive;font-weight:400;font-size:1em;line-height:1.08;color:var(--accent);text-shadow:0 .03em .12em rgba(40,8,40,.45)}
+.theme-romance .f-title::after{content:"";display:block;width:36%;height:1px;margin:.32em auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.theme-romance .f-subtitle{font-style:italic;font-size:.22em;margin-top:.5em;line-height:1.3;color:#fde9ee}
+.theme-romance .f-author{margin-top:auto;font-family:Marcellus,Georgia,"Noto Naskh Arabic",serif;text-transform:uppercase;letter-spacing:.32em;font-size:min(4.2cqw,3cqh);color:#fff;padding-inline-start:.32em}
+.theme-romance .art-veil{background:linear-gradient(180deg,rgba(42,20,51,.55),rgba(42,20,51,.1) 45%,rgba(42,20,51,.8))}
+.theme-romance .safe.b{padding:.5in .45in .1in;text-align:center;align-items:center}
+.theme-romance .b-copy{--fs:11.5pt;line-height:1.5;color:#f6e6ea;width:100%}
+.theme-romance .b-blurb p:first-child{font-style:italic;font-size:1.3em;line-height:1.3;color:var(--accent);margin-bottom:1em}
+.theme-romance .b-blurb p:first-child::before{content:"";display:block;width:3em;height:1px;margin:0 auto 1em;background:var(--accent)}
+.theme-romance .b-bio{margin-top:1.4em;font-size:.86em;color:#d9bfc8;font-style:italic}
+.theme-romance .b-foot{width:100%}
+.theme-romance .b-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.28em;font-size:9pt;color:var(--accent)}
+.theme-romance .spine-in{--fs:min(42cqw,3.2cqh);gap:1.4em}
+.theme-romance .s-title{font-family:"Pinyon Script","Snell Roundhand",cursive;font-size:1.45em;color:var(--accent)}
+.theme-romance .s-author{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.22em;font-size:.62em}
+.theme-romance .s-imprint{font-family:Marcellus,Georgia,serif;text-transform:uppercase;letter-spacing:.2em;font-size:.45em;color:var(--accent)}
+
+
+
+</style>
+</head>
+<body>
+<div class="bar" dir="ltr"><b>Letters to the Lighthouse</b><span>5 × 8 in paperback · full cover 10.99 × 8.25 in · spine 0.74 in = 296 pages × 0.0025 in (cream paper) · bleed 0.125 in</span><button type="button" id="guides-toggle" aria-pressed="false">Guides (G)</button></div>
+<main class="stage"><div class="cover theme-romance" lang="en" dir="ltr" style="width:10.99in;height:8.25in;--accent:#f0c98d" data-width-in="10.99" data-height-in="8.25" data-spine-in="0.74">
+<div class="ground"></div>
+<section class="panel back" style="left:0in;top:0;width:5.125in;height:8.25in"><div class="trimbox" style="left:0.125in;top:0.125in;width:5in;height:8in"><div class="safe b" style="left:0.125in;top:0.125in;width:4.75in;height:7.75in"><div class="b-copy" data-fitbox><div class="b-blurb"><p dir="auto">She came to Saltmarsh Bay to sell her late aunt&#39;s cottage. She did not plan to stay for the summer.</p>
+<p dir="auto">In a tin under the floorboards, Wren Ashby finds forty years of letters addressed to the lighthouse keeper, and never posted. The lighthouse has been dark for decades. Its new owner, a quiet boat-builder named Theo, is in no hurry to let her in.</p>
+<p dir="auto">A warm, funny love story about second chances, small towns and the words we keep for later.</p></div><div class="b-bio"><p dir="auto">Elodie Fairweather writes love stories set by the sea. She swims all year round and regrets it every January.</p></div></div>
+<div class="b-foot"><p class="b-imprint" dir="auto">Harbourlight Press</p></div></div><div class="barcode" style="left:2.75in;top:6.55in;width:2in;height:1.2in"></div></div></section>
+<section class="panel spine" style="left:5.125in;top:0;width:0.74in;height:8.25in"><div class="trimbox" style="left:0;top:0.125in;width:0.74in;height:8in"><div class="spine-in" data-fitbox style="left:0.0625in;right:0.0625in;top:0.375in;bottom:0.375in"><span class="s-author" dir="auto">Elodie Fairweather</span><span class="s-title" dir="auto">Letters to the Lighthouse</span><span class="s-imprint" dir="auto">Harbourlight Press</span></div></div></section>
+<section class="panel front" style="left:5.865in;top:0;width:5.125in;height:8.25in"><div class="art" aria-hidden="true"><svg viewBox="0 0 512.5 825" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="rom-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f0f2b"/><stop offset=".34" stop-color="#4e1f4c"/><stop offset=".6" stop-color="#a9436d"/><stop offset=".8" stop-color="#ec8f76"/><stop offset="1" stop-color="#ffcf9e"/></linearGradient>
+<radialGradient id="rom-sun"><stop offset="0" stop-color="#fff4d8"/><stop offset=".35" stop-color="#ffd59a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb08a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="512.5" height="825" fill="url(#rom-sky)"/>
+<circle cx="267.075" cy="652.5" r="208" fill="url(#rom-sun)"/>
+<circle cx="267.075" cy="652.5" r="65" fill="#fff1d6" opacity=".92"/>
+<circle cx="470.848" cy="451.326" r="9.676" fill="#fff" opacity="0.097"/><circle cx="105.794" cy="550.564" r="13.373" fill="#f0c98d" opacity="0.121"/><circle cx="440.486" cy="41.804" r="3.28" fill="#fff" opacity="0.201"/><circle cx="224.2" cy="119.073" r="4.686" fill="#fff" opacity="0.151"/><circle cx="119.919" cy="561.813" r="14.382" fill="#fff" opacity="0.163"/><circle cx="435.812" cy="399.213" r="18.557" fill="#fff" opacity="0.065"/><circle cx="383.225" cy="549.508" r="4.047" fill="#fff" opacity="0.144"/><circle cx="115.567" cy="276.962" r="8.839" fill="#fff" opacity="0.121"/><circle cx="18.587" cy="529.795" r="6.445" fill="#fff" opacity="0.054"/><circle cx="374.643" cy="385.184" r="12.71" fill="#fff" opacity="0.131"/><circle cx="418.247" cy="275.495" r="3.194" fill="#fff" opacity="0.195"/><circle cx="188.625" cy="491.865" r="5.395" fill="#fff" opacity="0.091"/><circle cx="51.176" cy="179.1" r="8.006" fill="#fff" opacity="0.17"/><circle cx="318.401" cy="508.732" r="10.381" fill="#fff" opacity="0.192"/><circle cx="157.917" cy="385.789" r="9.493" fill="#fff" opacity="0.17"/><circle cx="355.319" cy="515.663" r="4.045" fill="#fff" opacity="0.059"/><circle cx="412.522" cy="14.365" r="8.339" fill="#f0c98d" opacity="0.064"/><circle cx="428.299" cy="555.902" r="18.676" fill="#fff" opacity="0.122"/><circle cx="132.024" cy="476.532" r="5.791" fill="#fff" opacity="0.07"/><circle cx="164.732" cy="353.366" r="17.712" fill="#fff" opacity="0.114"/><circle cx="427.566" cy="332.225" r="9.323" fill="#fff" opacity="0.121"/><circle cx="330.837" cy="271.864" r="8.036" fill="#fff" opacity="0.163"/><circle cx="424.903" cy="535.587" r="3.656" fill="#fff" opacity="0.145"/><circle cx="278.846" cy="76.681" r="4.454" fill="#fff" opacity="0.123"/><circle cx="141.011" cy="608.226" r="19.727" fill="#fff" opacity="0.057"/><circle cx="366.189" cy="579.767" r="3.218" fill="#fff" opacity="0.095"/><circle cx="131.155" cy="95.173" r="5.618" fill="#fff" opacity="0.058"/><circle cx="36.522" cy="364.731" r="12.713" fill="#fff" opacity="0.09"/><circle cx="264.164" cy="24.666" r="6.174" fill="#fff" opacity="0.156"/><circle cx="396.561" cy="78.63" r="6.228" fill="#fff" opacity="0.179"/><circle cx="229.748" cy="406.397" r="3.136" fill="#f0c98d" opacity="0.189"/><circle cx="282.179" cy="184.072" r="8.427" fill="#fff" opacity="0.099"/><circle cx="372.644" cy="224.757" r="7.377" fill="#fff" opacity="0.209"/><circle cx="232.933" cy="71.268" r="11.322" fill="#f0c98d" opacity="0.156"/>
+<path d="M0 825 L0 676.5 Q42.708 706.427 85.417 671.583 Q128.125 695.422 170.833 679.154 Q213.542 656.696 256.25 684.284 Q298.958 646.983 341.667 682.258 Q384.375 680.512 427.083 674.938 Q469.792 708.164 512.5 669.054 L512.5 825 Z" fill="#7a3159"/>
+<path d="M0 825 L0 716.5 Q42.708 700.783 85.417 712.127 Q128.125 734.624 170.833 709.538 Q213.542 741.913 256.25 713.35 Q298.958 711.972 341.667 720.058 Q384.375 688.664 427.083 723.495 Q469.792 706.136 512.5 720.501 L512.5 825 Z" fill="#4a1d45"/>
+<path d="M0 825 L0 756.5 Q42.708 738.856 85.417 753.918 Q128.125 767.457 170.833 750.547 Q213.542 780.006 256.25 752.65 Q298.958 758.119 341.667 758.292 Q384.375 733.86 427.083 762.287 Q469.792 742.769 512.5 760.961 L512.5 825 Z" fill="#2a1433"/>
+<g fill="none" stroke="#f0c98d" stroke-opacity=".75">
+<g stroke-width="1.125"><rect x="22.5" y="35" width="455" height="755"/></g><g stroke-width="0.563"><rect x="28.8" y="41.3" width="442.4" height="742.4"/></g>
+</g></svg></div><div class="trimbox" style="left:0in;top:0.125in;width:5in;height:8in"><div class="safe f" style="left:0.125in;top:0.125in;width:4.75in;height:7.75in">
+<div class="f-titlebox" data-fitbox style="--chars:10;--len:25"><h1 class="f-title" dir="auto"><span class="w">Letters</span> <span class="w">to</span> <span class="w">the</span> <span class="w">Lighthouse</span></h1><p class="f-subtitle" dir="auto">A Saltmarsh Bay novel</p></div>
+<p class="f-author" dir="auto">Elodie Fairweather</p></div></div></section>
+<svg class="guides" viewBox="0 0 10.99 8.25" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<style>.g-bleed{fill:#ff2d55;fill-opacity:.28}.g-trim{fill:none;stroke:#ff2d55;stroke-width:1.5px;vector-effect:non-scaling-stroke}.g-spine{stroke:#0a84ff;stroke-width:1.5px;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}.g-hinge{stroke:#bf5af2;stroke-width:1px;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.g-safe{fill:none;stroke:#00c7be;stroke-width:1.25px;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}.g-bar{fill:#ff9f0a;fill-opacity:.25;stroke:#ff9f0a;stroke-width:1.5px;vector-effect:non-scaling-stroke}text{font-size:.11px;fill:#fff;paint-order:stroke;stroke:#000;stroke-width:.025px;font-weight:700}.g-big{font-size:.16px}</style>
+<path class="g-bleed" fill-rule="evenodd" d="M0 0H10.99V8.25H0Z M0.125 0.125V8.125H10.865V0.125Z"/>
+<rect class="g-trim" x="0.125" y="0.125" width="10.74" height="8"/>
+<line class="g-spine" x1="5.125" y1="0" x2="5.125" y2="8.25"/><line class="g-spine" x1="5.865" y1="0" x2="5.865" y2="8.25"/>
+<rect class="g-safe" x="0.25" y="0.25" width="4.75" height="7.75"/><rect class="g-safe" x="5.99" y="0.25" width="4.75" height="7.75"/><rect class="g-safe" x="5.188" y="0.25" width="0.615" height="7.75"/>
+<rect class="g-bar" x="2.875" y="6.675" width="2" height="1.2"/>
+<text x="3.875" y="7.315" text-anchor="middle">barcode 2 × 1.2 in</text>
+<text x="2.625" y="0.545" text-anchor="middle" class="g-big">BACK</text><text x="8.365" y="0.545" text-anchor="middle" class="g-big">FRONT</text>
+<text x="5.495" y="8.005" text-anchor="middle">0.74 in</text>
+<text x="0.06" y="0.095" text-anchor="start">bleed 0.125 in</text>
+<text x="10.93" y="0.095" text-anchor="end">10.99 × 8.25 in</text>
+<text x="0.29" y="7.95" text-anchor="start">safe 0.125 in</text>
+</svg>
+</div></main>
+<script>function fitAll(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var s=1;b.style.setProperty('--fit','1');function over(){var cs=getComputedStyle(b),f=parseFloat,room=b.clientHeight-f(cs.paddingTop)-f(cs.paddingBottom),lo=1e9,hi=-1e9;for(var i=0;i<b.children.length;i++){var c=b.children[i],m=getComputedStyle(c);lo=Math.min(lo,c.offsetTop-f(m.marginTop));hi=Math.max(hi,c.offsetTop+c.offsetHeight+f(m.marginBottom));}return (b.children.length&&(hi-lo)>room+1)||b.scrollWidth>b.clientWidth+Math.max(2,0.08*f(cs.fontSize));}while(over()&&s>0.4){s=Math.round((s-0.025)*1000)/1000;b.style.setProperty('--fit',String(s));}b.setAttribute('data-scale',String(s));if(s<min)min=s;if(over())bad++;});var h=document.documentElement;h.setAttribute('data-fit',bad?'overflow':'ok');h.setAttribute('data-scale',String(min));}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);addEventListener('load',fitAll);addEventListener('beforeprint',fitAll);(function(){var h=document.documentElement,b=document.getElementById('guides-toggle');function set(on){h.classList.toggle('show-guides',on);if(b)b.setAttribute('aria-pressed',String(on));}
+if(b)b.addEventListener('click',function(){set(!h.classList.contains('show-guides'))});addEventListener('keydown',function(e){if(e.key==='g'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)set(!h.classList.contains('show-guides'))});
+var st=document.querySelector('.stage'),c=st&&st.querySelector('.cover');function zoom(){if(!c)return;st.style.zoom='1';var w=c.getBoundingClientRect().width,z=Math.min(1,(innerWidth-40)/w);st.style.zoom=String(z);}
+zoom();addEventListener('resize',zoom);addEventListener('beforeprint',function(){st.style.zoom='1'});addEventListener('afterprint',zoom);})();</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/bookcover-md.schema.json",
+  "title": "A Casa das Marés",
+  "subtitle": "Romance",
+  "author": "Inês Valadares",
+  "blurb": "Todos os verões, a maré leva um pouco mais do quintal da avó Celeste.\n\nQuando a casa de Vila do Sal fica vazia, três irmãs que não se falam há doze anos voltam para a esvaziar. Entre caixas de cartas, redes por remendar e um barco que nunca chegou a ser pintado, descobrem que a casa guardou mais do que a família quis lembrar.\n\nUm romance sobre heranças, silêncios e o mar que tudo devolve.",
+  "author_bio": "Inês Valadares nasceu numa vila piscatória do norte e vive hoje entre o Porto e a costa. A Casa das Marés é o seu primeiro romance.",
+  "publisher": "Edições Maré Baixa",
+  "trim": "5.5x8.5",
+  "pages": 312,
+  "paper": "cream",
+  "binding": "paperback",
+  "theme": "literary",
+  "lang": "pt-PT",
+  "mood": "quiet literary family saga by the sea"
+}

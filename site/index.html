@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bookcover-md · Print-ready book covers with the right spine width</title>
+<meta name="description" content="Describe your book, get a print-ready cover with the right spine width, and an ebook cover to match. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/bookcover-md/">
+<meta name="theme-color" content="#f2efe8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="bookcover-md: print-ready book covers">
+<meta property="og:description" content="Describe your book, get a print-ready cover with the right spine width, and an ebook cover to match.">
+<meta property="og:url" content="https://isatimur.github.io/bookcover-md/">
+<meta property="og:image" content="https://isatimur.github.io/bookcover-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="bookcover-md: three book covers made by the engine, a thriller, a romance and a literary novel, next to the spine formula.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="bookcover-md home"><span class="mark" aria-hidden="true"></span>bookcover-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/bookcover-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy crop">
+        <p class="eyebrow">Open-source agent skill · zero-dependency CLI</p>
+        <h1>Your book, <em>wrapped</em> and ready for the printer.</h1>
+        <p class="lede">Describe your book. Get a print-ready cover with the right spine width, and an ebook cover to match.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/bookcover-md">Read the source</a>
+        </div>
+        <p class="formula" aria-label="Spine width formula"><span>384 pages</span><span class="op">×</span><span>0.002252 in</span><span class="op">=</span><b>0.8648 in spine</b></p>
+      </div>
+      <div class="hero-art">
+        <a class="book book-1" href="examples/letters-to-the-lighthouse-romance.html"><img src="shots/mock-romance.png" width="1017" height="1268" alt="Letters to the Lighthouse by Elodie Fairweather: a gold script title over a dusk sky, as a 3D paperback"></a>
+        <a class="book book-2" href="examples/a-casa-das-mares-literary.html"><img src="shots/mock-literary.png" width="1013" height="1227" alt="A Casa das Marés by Inês Valadares: a hatched blue sun over wave lines, as a 3D paperback"></a>
+        <a class="book book-3" href="examples/the-glass-witness-thriller.html"><img src="shots/mock-thriller.png" width="1014" height="1194" alt="The Glass Witness by Rowan Achterberg: stacked white capitals, a red slash and shattered glass on black, as a 3D paperback"></a>
+      </div>
+    </div>
+    <div class="colour-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Three steps from a description to a file the printer accepts.</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-no">1</span>
+          <h3>Describe the book</h3>
+          <p>Title, author, trim size, page count and paper. Add a blurb and a bio if you have them. Your agent writes a small JSON file and checks it.</p>
+        </li>
+        <li>
+          <span class="step-no">2</span>
+          <h3>Pick from three themes</h3>
+          <p>The agent picks the three themes that suit your genre and shows them side by side as 3D books. You choose one.</p>
+        </li>
+        <li>
+          <span class="step-no">3</span>
+          <h3>Print, upload, list</h3>
+          <p>You get the full wrap at the exact size, a 1600 × 2560 ebook cover and a 3D mockup for your website.</p>
+        </li>
+      </ol>
+      <blockquote class="ask">“Make a cover for my thriller. 6 by 9, 384 pages on white paper. It is called The Glass Witness.”</blockquote>
+    </div>
+  </section>
+
+  <section class="band guides" aria-labelledby="guides-title">
+    <div class="wrap guides-grid">
+      <div>
+        <p class="eyebrow">The spine is arithmetic</p>
+        <h2 id="guides-title">Exact sizes, with guides you can switch on.</h2>
+        <p>The spine width is the page count times the thickness of one page, from Amazon KDP's published values: 0.002252 in for white paper, 0.0025 in for cream. The engine adds 0.125 in of bleed, keeps text inside the safe area, and keeps the 2 × 1.2 in barcode area clear.</p>
+        <p>Press <kbd>G</kbd> in the cover file to see every line. The guides never print.</p>
+        <ul class="legend">
+          <li><i class="l-bleed"></i>Bleed, trimmed off</li>
+          <li><i class="l-trim"></i>Trim</li>
+          <li><i class="l-spine"></i>Spine folds</li>
+          <li><i class="l-safe"></i>Safe area</li>
+          <li><i class="l-bar"></i>Barcode area</li>
+        </ul>
+      </div>
+      <figure class="proof">
+        <img src="shots/guides.jpg" width="1260" height="889" loading="lazy" alt="The Glass Witness full cover with guides on: red bleed edge, blue spine folds, dashed safe areas and an orange barcode box, labelled 13.115 by 9.25 inches">
+      </figure>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="eyebrow">Themes</p>
+      <h2 id="themes-title">Five themes, five kinds of book.</h2>
+      <p class="section-lede">Each theme has its own type, art and layout. The art is drawn from your title, so no two books look the same. Every image here is real output from the engine.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/a-casa-das-mares-literary.html"><img src="shots/mock-literary.png" width="1013" height="1227" loading="lazy" alt="Literary theme: a hatched blue sun over fine wave lines, italic Garamond title"></a>
+          <figcaption><b>literary</b><span>Cormorant Garamond · EB Garamond</span>A letterpress print for literary fiction and poetry.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/the-glass-witness-thriller.html"><img src="shots/mock-thriller.png" width="1014" height="1194" loading="lazy" alt="Thriller theme: stacked condensed capitals, a red slash and shattered glass on black"></a>
+          <figcaption><b>thriller</b><span>Anton · Barlow Condensed</span>Black, grain and one red blade. Big author name.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/letters-to-the-lighthouse-romance.html"><img src="shots/mock-romance.png" width="1017" height="1268" loading="lazy" alt="Romance theme: gold script title over a plum and apricot dusk sky with a low sun"></a>
+          <figcaption><b>romance</b><span>Pinyon Script · Marcellus</span>A dusk sky, bokeh lights and a fine gold frame.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/otto-and-the-moon-ladder-picture-book.html"><img src="shots/mock-picture-book.png" width="929" height="831" loading="lazy" alt="Picture-book theme: a square cover with a rainbow-lettered title, sun, clouds and green hills"></a>
+          <figcaption><b>picture-book</b><span>Baloo 2</span>Bright and bouncy, for picture and colouring books.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/the-slow-yes-business.html"><img src="shots/mock-business.png" width="977" height="1194" loading="lazy" alt="Business theme: a tight black title on white over a yellow block with rising black squares"></a>
+          <figcaption><b>business</b><span>Schibsted Grotesk · Newsreader</span>Clean and confident, for non-fiction.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="eyebrow">Examples</p>
+      <h2 id="examples-title">Full wraps: back, spine, front.</h2>
+      <p class="section-lede">Seven invented books, in English, Portuguese and Arabic. Open any one to see the print file, then press <kbd>G</kbd>.</p>
+      <div class="wraps">
+        <figure>
+          <a href="examples/the-glass-witness-thriller.html"><img src="shots/wrap-the-glass-witness.jpg" width="1260" height="889" loading="lazy" alt="The Glass Witness, full wrap: blurb on the black back, red and white spine, stacked title on the front"></a>
+          <figcaption><b>The Glass Witness</b> 6 × 9 in · 384 pages · white · spine 0.8648 in</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/a-casa-das-mares-literary.html"><img src="shots/wrap-a-casa-das-mares.jpg" width="1156" height="841" loading="lazy" alt="A Casa das Marés, full wrap in Portuguese: blurb on a sea-glass back, blue spine, hatched sun on the front"></a>
+          <figcaption><b>A Casa das Marés</b> Portuguese · 5.5 × 8.5 in · 312 pages · cream · spine 0.78 in</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/letters-to-the-lighthouse-romance.html"><img src="shots/wrap-letters-to-the-lighthouse.jpg" width="1056" height="793" loading="lazy" alt="Letters to the Lighthouse, full wrap: plum back with gold type, script title on a dusk sky"></a>
+          <figcaption><b>Letters to the Lighthouse</b> 5 × 8 in · 296 pages · cream · spine 0.74 in</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/the-slow-yes-business.html"><img src="shots/wrap-the-slow-yes.jpg" width="1228" height="889" loading="lazy" alt="The Slow Yes, full wrap: white back, yellow spine, black title and yellow block on the front"></a>
+          <figcaption><b>The Slow Yes</b> 6 × 9 in · 232 pages · white · spine 0.5225 in</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/milh-ala-al-ataba-literary.html"><img src="shots/wrap-milh-ala-al-ataba.jpg" width="1020" height="793" loading="lazy" alt="An Arabic poetry collection, full wrap mirrored for right-to-left reading: front on the left, back on the right"></a>
+          <figcaption><b>ملح على العتبة</b> Arabic, right to left · 5 × 8 in · 144 pages · spine 0.36 in</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/dino-doodle-days-picture-book.html"><img src="shots/wrap-dino-doodle-days.jpg" width="1670" height="1081" loading="lazy" alt="Dino Doodle Days colouring book, full wrap: sky-blue back with a white blurb card, rainbow title on the front"></a>
+          <figcaption><b>Dino Doodle Days</b> Colouring book · 8.5 × 11 in · 64 pages · no spine text under 80 pages</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/otto-and-the-moon-ladder-picture-book.html"><img src="shots/wrap-otto-and-the-moon-ladder.jpg" width="1616" height="817" loading="lazy" alt="Otto and the Moon Ladder, square picture book, full wrap with a blurb card on the back and a sunny scene on the front"></a>
+          <figcaption><b>Otto and the Moon Ladder</b> Square · 8.25 × 8.25 in · 32 pages</figcaption>
+        </figure>
+      </div>
+      <div class="ebook-row">
+        <img src="shots/ebook.jpg" width="800" height="1280" loading="lazy" alt="The ebook cover of Letters to the Lighthouse, 1600 by 2560 pixels, laid out for the taller shape">
+        <div>
+          <h3>And an ebook cover to match</h3>
+          <p>The same design, laid out again for 1600 × 2560 px, the size Kindle asks for. It is not a crop of the print front.</p>
+          <pre><code>npx github:isatimur/bookcover-md ebook book.json --out ebook.png</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="eyebrow">Install</p>
+      <h2 id="install-title">Add it to your agent.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/bookcover-md
+/plugin install bookcover-md@bookcover-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/bookcover-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/bookcover-md specs book.json
+npx github:isatimur/bookcover-md render book.json --out cover.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. No dependencies. Playwright is optional, for PDF and PNG export. Check the size against KDP's cover template before you upload.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="mark" aria-hidden="true"></span>bookcover-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/bookcover-md">Source on GitHub</a>. Every book on this page is invented.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Book cover",
+      "description": "Describe your book, get a print-ready cover with the right spine width, and an ebook cover to match.",
+      "skills": ["bookcover-md"]
+    }
+  ]
+}
